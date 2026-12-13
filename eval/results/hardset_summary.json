@@ -1,0 +1,2106 @@
+{
+  "dataset": "hardset",
+  "dataset_size": 60,
+  "clean_doc_count": 12,
+  "total_ground_truth_risks": 95,
+  "templates": {
+    "A": 20,
+    "B": 20,
+    "C": 20
+  },
+  "methods": {
+    "baseline_keyword": {
+      "precision": 100.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "arithmetic_recall": 0.0,
+      "consistency_recall": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 95,
+      "per_category": {
+        "line_arithmetic_error": {
+          "label": "分项乘法算术错误",
+          "support": 17,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "sum_mismatch_error": {
+          "label": "分项累加总价偏差",
+          "support": 12,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cn_rmb_mismatch": {
+          "label": "人民币大小写不一致",
+          "support": 9,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cross_section_conflict": {
+          "label": "跨章节工期/质保冲突",
+          "support": 14,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "exceed_ceiling_price": {
+          "label": "报价超最高限价",
+          "support": 10,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "deposit_over_limit": {
+          "label": "保证金超法定2%上限",
+          "support": 16,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "payment_ratio_error": {
+          "label": "分期付款比例≠100%",
+          "support": 11,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "semantic_or_redline_trap": {
+          "label": "排他性/霸王语义陷阱",
+          "support": 6,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "clean_doc_false_alarms": [],
+      "by_template": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0
+      },
+      "errors": [
+        {
+          "doc": "hs_003",
+          "template": "A",
+          "missed": [
+            "payment_ratio_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_004",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit",
+            "line_arithmetic_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_005",
+          "template": "C",
+          "missed": [
+            "deposit_over_limit",
+            "line_arithmetic_error",
+            "payment_ratio_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_006",
+          "template": "A",
+          "missed": [
+            "exceed_ceiling_price"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_007",
+          "template": "B",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_008",
+          "template": "C",
+          "missed": [
+            "cross_section_conflict",
+            "line_arithmetic_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_009",
+          "template": "A",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_010",
+          "template": "B",
+          "missed": [
+            "line_arithmetic_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_013",
+          "template": "B",
+          "missed": [
+            "cross_section_conflict",
+            "deposit_over_limit"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_014",
+          "template": "C",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_015",
+          "template": "A",
+          "missed": [
+            "exceed_ceiling_price",
+            "payment_ratio_error",
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_016",
+          "template": "B",
+          "missed": [
+            "cn_rmb_mismatch",
+            "cross_section_conflict",
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_017",
+          "template": "C",
+          "missed": [
+            "cn_rmb_mismatch",
+            "line_arithmetic_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_018",
+          "template": "A",
+          "missed": [
+            "line_arithmetic_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_019",
+          "template": "B",
+          "missed": [
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_020",
+          "template": "C",
+          "missed": [
+            "deposit_over_limit",
+            "exceed_ceiling_price"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_023",
+          "template": "C",
+          "missed": [
+            "deposit_over_limit"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_024",
+          "template": "A",
+          "missed": [
+            "cn_rmb_mismatch",
+            "deposit_over_limit"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_025",
+          "template": "B",
+          "missed": [
+            "payment_ratio_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_026",
+          "template": "C",
+          "missed": [
+            "cross_section_conflict",
+            "deposit_over_limit",
+            "line_arithmetic_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_027",
+          "template": "A",
+          "missed": [
+            "cn_rmb_mismatch",
+            "line_arithmetic_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_028",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit",
+            "payment_ratio_error",
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_029",
+          "template": "C",
+          "missed": [
+            "line_arithmetic_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_030",
+          "template": "A",
+          "missed": [
+            "cross_section_conflict",
+            "exceed_ceiling_price",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_033",
+          "template": "A",
+          "missed": [
+            "deposit_over_limit",
+            "line_arithmetic_error",
+            "payment_ratio_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_034",
+          "template": "B",
+          "missed": [
+            "line_arithmetic_error",
+            "payment_ratio_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_035",
+          "template": "C",
+          "missed": [
+            "exceed_ceiling_price",
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_036",
+          "template": "A",
+          "missed": [
+            "exceed_ceiling_price",
+            "line_arithmetic_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_037",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_038",
+          "template": "C",
+          "missed": [
+            "deposit_over_limit",
+            "line_arithmetic_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_039",
+          "template": "A",
+          "missed": [
+            "cn_rmb_mismatch",
+            "deposit_over_limit",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_040",
+          "template": "B",
+          "missed": [
+            "cn_rmb_mismatch",
+            "deposit_over_limit",
+            "exceed_ceiling_price"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_043",
+          "template": "B",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_044",
+          "template": "C",
+          "missed": [
+            "deposit_over_limit",
+            "exceed_ceiling_price"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_045",
+          "template": "A",
+          "missed": [
+            "cn_rmb_mismatch",
+            "exceed_ceiling_price",
+            "payment_ratio_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_046",
+          "template": "B",
+          "missed": [
+            "line_arithmetic_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_047",
+          "template": "C",
+          "missed": [
+            "line_arithmetic_error",
+            "payment_ratio_error",
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_048",
+          "template": "A",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_049",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit",
+            "line_arithmetic_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_050",
+          "template": "C",
+          "missed": [
+            "cross_section_conflict",
+            "deposit_over_limit",
+            "exceed_ceiling_price"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_053",
+          "template": "C",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_054",
+          "template": "A",
+          "missed": [
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_055",
+          "template": "B",
+          "missed": [
+            "payment_ratio_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_056",
+          "template": "C",
+          "missed": [
+            "line_arithmetic_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_057",
+          "template": "A",
+          "missed": [
+            "cn_rmb_mismatch",
+            "cross_section_conflict",
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_058",
+          "template": "B",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_059",
+          "template": "C",
+          "missed": [
+            "payment_ratio_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_060",
+          "template": "A",
+          "missed": [
+            "cn_rmb_mismatch"
+          ],
+          "false": []
+        }
+      ]
+    },
+    "baseline_semantic_only": {
+      "precision": 100.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "arithmetic_recall": 0.0,
+      "consistency_recall": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 95,
+      "per_category": {
+        "line_arithmetic_error": {
+          "label": "分项乘法算术错误",
+          "support": 17,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "sum_mismatch_error": {
+          "label": "分项累加总价偏差",
+          "support": 12,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cn_rmb_mismatch": {
+          "label": "人民币大小写不一致",
+          "support": 9,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cross_section_conflict": {
+          "label": "跨章节工期/质保冲突",
+          "support": 14,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "exceed_ceiling_price": {
+          "label": "报价超最高限价",
+          "support": 10,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "deposit_over_limit": {
+          "label": "保证金超法定2%上限",
+          "support": 16,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "payment_ratio_error": {
+          "label": "分期付款比例≠100%",
+          "support": 11,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "semantic_or_redline_trap": {
+          "label": "排他性/霸王语义陷阱",
+          "support": 6,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "clean_doc_false_alarms": [],
+      "by_template": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0
+      },
+      "errors": [
+        {
+          "doc": "hs_003",
+          "template": "A",
+          "missed": [
+            "payment_ratio_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_004",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit",
+            "line_arithmetic_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_005",
+          "template": "C",
+          "missed": [
+            "deposit_over_limit",
+            "line_arithmetic_error",
+            "payment_ratio_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_006",
+          "template": "A",
+          "missed": [
+            "exceed_ceiling_price"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_007",
+          "template": "B",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_008",
+          "template": "C",
+          "missed": [
+            "cross_section_conflict",
+            "line_arithmetic_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_009",
+          "template": "A",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_010",
+          "template": "B",
+          "missed": [
+            "line_arithmetic_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_013",
+          "template": "B",
+          "missed": [
+            "cross_section_conflict",
+            "deposit_over_limit"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_014",
+          "template": "C",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_015",
+          "template": "A",
+          "missed": [
+            "exceed_ceiling_price",
+            "payment_ratio_error",
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_016",
+          "template": "B",
+          "missed": [
+            "cn_rmb_mismatch",
+            "cross_section_conflict",
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_017",
+          "template": "C",
+          "missed": [
+            "cn_rmb_mismatch",
+            "line_arithmetic_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_018",
+          "template": "A",
+          "missed": [
+            "line_arithmetic_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_019",
+          "template": "B",
+          "missed": [
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_020",
+          "template": "C",
+          "missed": [
+            "deposit_over_limit",
+            "exceed_ceiling_price"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_023",
+          "template": "C",
+          "missed": [
+            "deposit_over_limit"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_024",
+          "template": "A",
+          "missed": [
+            "cn_rmb_mismatch",
+            "deposit_over_limit"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_025",
+          "template": "B",
+          "missed": [
+            "payment_ratio_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_026",
+          "template": "C",
+          "missed": [
+            "cross_section_conflict",
+            "deposit_over_limit",
+            "line_arithmetic_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_027",
+          "template": "A",
+          "missed": [
+            "cn_rmb_mismatch",
+            "line_arithmetic_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_028",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit",
+            "payment_ratio_error",
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_029",
+          "template": "C",
+          "missed": [
+            "line_arithmetic_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_030",
+          "template": "A",
+          "missed": [
+            "cross_section_conflict",
+            "exceed_ceiling_price",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_033",
+          "template": "A",
+          "missed": [
+            "deposit_over_limit",
+            "line_arithmetic_error",
+            "payment_ratio_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_034",
+          "template": "B",
+          "missed": [
+            "line_arithmetic_error",
+            "payment_ratio_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_035",
+          "template": "C",
+          "missed": [
+            "exceed_ceiling_price",
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_036",
+          "template": "A",
+          "missed": [
+            "exceed_ceiling_price",
+            "line_arithmetic_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_037",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_038",
+          "template": "C",
+          "missed": [
+            "deposit_over_limit",
+            "line_arithmetic_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_039",
+          "template": "A",
+          "missed": [
+            "cn_rmb_mismatch",
+            "deposit_over_limit",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_040",
+          "template": "B",
+          "missed": [
+            "cn_rmb_mismatch",
+            "deposit_over_limit",
+            "exceed_ceiling_price"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_043",
+          "template": "B",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_044",
+          "template": "C",
+          "missed": [
+            "deposit_over_limit",
+            "exceed_ceiling_price"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_045",
+          "template": "A",
+          "missed": [
+            "cn_rmb_mismatch",
+            "exceed_ceiling_price",
+            "payment_ratio_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_046",
+          "template": "B",
+          "missed": [
+            "line_arithmetic_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_047",
+          "template": "C",
+          "missed": [
+            "line_arithmetic_error",
+            "payment_ratio_error",
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_048",
+          "template": "A",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_049",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit",
+            "line_arithmetic_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_050",
+          "template": "C",
+          "missed": [
+            "cross_section_conflict",
+            "deposit_over_limit",
+            "exceed_ceiling_price"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_053",
+          "template": "C",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_054",
+          "template": "A",
+          "missed": [
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_055",
+          "template": "B",
+          "missed": [
+            "payment_ratio_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_056",
+          "template": "C",
+          "missed": [
+            "line_arithmetic_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_057",
+          "template": "A",
+          "missed": [
+            "cn_rmb_mismatch",
+            "cross_section_conflict",
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_058",
+          "template": "B",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_059",
+          "template": "C",
+          "missed": [
+            "payment_ratio_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_060",
+          "template": "A",
+          "missed": [
+            "cn_rmb_mismatch"
+          ],
+          "false": []
+        }
+      ]
+    },
+    "ablation_semantic_plus_arith": {
+      "precision": 100.0,
+      "recall": 29.47,
+      "f1": 45.53,
+      "arithmetic_recall": 73.68,
+      "consistency_recall": 0.0,
+      "tp": 28,
+      "fp": 0,
+      "fn": 67,
+      "per_category": {
+        "line_arithmetic_error": {
+          "label": "分项乘法算术错误",
+          "support": 17,
+          "precision": 100.0,
+          "recall": 70.59,
+          "f1": 82.76
+        },
+        "sum_mismatch_error": {
+          "label": "分项累加总价偏差",
+          "support": 12,
+          "precision": 100.0,
+          "recall": 58.33,
+          "f1": 73.68
+        },
+        "cn_rmb_mismatch": {
+          "label": "人民币大小写不一致",
+          "support": 9,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        },
+        "cross_section_conflict": {
+          "label": "跨章节工期/质保冲突",
+          "support": 14,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "exceed_ceiling_price": {
+          "label": "报价超最高限价",
+          "support": 10,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "deposit_over_limit": {
+          "label": "保证金超法定2%上限",
+          "support": 16,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "payment_ratio_error": {
+          "label": "分期付款比例≠100%",
+          "support": 11,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "semantic_or_redline_trap": {
+          "label": "排他性/霸王语义陷阱",
+          "support": 6,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "clean_doc_false_alarms": [],
+      "by_template": {
+        "A": 62.5,
+        "B": 12.5,
+        "C": 51.16
+      },
+      "errors": [
+        {
+          "doc": "hs_003",
+          "template": "A",
+          "missed": [
+            "payment_ratio_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_004",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit",
+            "line_arithmetic_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_005",
+          "template": "C",
+          "missed": [
+            "deposit_over_limit",
+            "payment_ratio_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_006",
+          "template": "A",
+          "missed": [
+            "exceed_ceiling_price"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_007",
+          "template": "B",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_008",
+          "template": "C",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_009",
+          "template": "A",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_010",
+          "template": "B",
+          "missed": [
+            "line_arithmetic_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_013",
+          "template": "B",
+          "missed": [
+            "cross_section_conflict",
+            "deposit_over_limit"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_014",
+          "template": "C",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_015",
+          "template": "A",
+          "missed": [
+            "exceed_ceiling_price",
+            "payment_ratio_error",
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_016",
+          "template": "B",
+          "missed": [
+            "cross_section_conflict",
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_019",
+          "template": "B",
+          "missed": [
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_020",
+          "template": "C",
+          "missed": [
+            "deposit_over_limit",
+            "exceed_ceiling_price"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_023",
+          "template": "C",
+          "missed": [
+            "deposit_over_limit"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_024",
+          "template": "A",
+          "missed": [
+            "deposit_over_limit"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_025",
+          "template": "B",
+          "missed": [
+            "payment_ratio_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_026",
+          "template": "C",
+          "missed": [
+            "cross_section_conflict",
+            "deposit_over_limit"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_028",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit",
+            "payment_ratio_error",
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_030",
+          "template": "A",
+          "missed": [
+            "cross_section_conflict",
+            "exceed_ceiling_price"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_033",
+          "template": "A",
+          "missed": [
+            "deposit_over_limit",
+            "payment_ratio_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_034",
+          "template": "B",
+          "missed": [
+            "line_arithmetic_error",
+            "payment_ratio_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_035",
+          "template": "C",
+          "missed": [
+            "exceed_ceiling_price",
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_036",
+          "template": "A",
+          "missed": [
+            "exceed_ceiling_price"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_037",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_038",
+          "template": "C",
+          "missed": [
+            "deposit_over_limit"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_039",
+          "template": "A",
+          "missed": [
+            "deposit_over_limit"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_040",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit",
+            "exceed_ceiling_price"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_043",
+          "template": "B",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_044",
+          "template": "C",
+          "missed": [
+            "deposit_over_limit",
+            "exceed_ceiling_price"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_045",
+          "template": "A",
+          "missed": [
+            "exceed_ceiling_price",
+            "payment_ratio_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_046",
+          "template": "B",
+          "missed": [
+            "line_arithmetic_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_047",
+          "template": "C",
+          "missed": [
+            "payment_ratio_error",
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_048",
+          "template": "A",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_049",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit",
+            "line_arithmetic_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_050",
+          "template": "C",
+          "missed": [
+            "cross_section_conflict",
+            "deposit_over_limit",
+            "exceed_ceiling_price"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_053",
+          "template": "C",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_055",
+          "template": "B",
+          "missed": [
+            "payment_ratio_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_057",
+          "template": "A",
+          "missed": [
+            "cross_section_conflict",
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_058",
+          "template": "B",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_059",
+          "template": "C",
+          "missed": [
+            "payment_ratio_error"
+          ],
+          "false": []
+        }
+      ]
+    },
+    "bidaudit_dual_engine_offline": {
+      "precision": 100.0,
+      "recall": 62.11,
+      "f1": 76.62,
+      "arithmetic_recall": 73.68,
+      "consistency_recall": 60.78,
+      "tp": 59,
+      "fp": 0,
+      "fn": 36,
+      "per_category": {
+        "line_arithmetic_error": {
+          "label": "分项乘法算术错误",
+          "support": 17,
+          "precision": 100.0,
+          "recall": 70.59,
+          "f1": 82.76
+        },
+        "sum_mismatch_error": {
+          "label": "分项累加总价偏差",
+          "support": 12,
+          "precision": 100.0,
+          "recall": 58.33,
+          "f1": 73.68
+        },
+        "cn_rmb_mismatch": {
+          "label": "人民币大小写不一致",
+          "support": 9,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        },
+        "cross_section_conflict": {
+          "label": "跨章节工期/质保冲突",
+          "support": 14,
+          "precision": 100.0,
+          "recall": 28.57,
+          "f1": 44.44
+        },
+        "exceed_ceiling_price": {
+          "label": "报价超最高限价",
+          "support": 10,
+          "precision": 100.0,
+          "recall": 60.0,
+          "f1": 75.0
+        },
+        "deposit_over_limit": {
+          "label": "保证金超法定2%上限",
+          "support": 16,
+          "precision": 100.0,
+          "recall": 62.5,
+          "f1": 76.92
+        },
+        "payment_ratio_error": {
+          "label": "分期付款比例≠100%",
+          "support": 11,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        },
+        "semantic_or_redline_trap": {
+          "label": "排他性/霸王语义陷阱",
+          "support": 6,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "clean_doc_false_alarms": [],
+      "by_template": {
+        "A": 96.88,
+        "B": 37.84,
+        "C": 79.25
+      },
+      "errors": [
+        {
+          "doc": "hs_004",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit",
+            "line_arithmetic_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_007",
+          "template": "B",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_008",
+          "template": "C",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_010",
+          "template": "B",
+          "missed": [
+            "line_arithmetic_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_013",
+          "template": "B",
+          "missed": [
+            "cross_section_conflict",
+            "deposit_over_limit"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_014",
+          "template": "C",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_015",
+          "template": "A",
+          "missed": [
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_016",
+          "template": "B",
+          "missed": [
+            "cross_section_conflict",
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_019",
+          "template": "B",
+          "missed": [
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_020",
+          "template": "C",
+          "missed": [
+            "exceed_ceiling_price"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_025",
+          "template": "B",
+          "missed": [
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_026",
+          "template": "C",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_028",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit",
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_034",
+          "template": "B",
+          "missed": [
+            "line_arithmetic_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_035",
+          "template": "C",
+          "missed": [
+            "exceed_ceiling_price",
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_037",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_040",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_043",
+          "template": "B",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_044",
+          "template": "C",
+          "missed": [
+            "exceed_ceiling_price"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_046",
+          "template": "B",
+          "missed": [
+            "line_arithmetic_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_047",
+          "template": "C",
+          "missed": [
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_049",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit",
+            "line_arithmetic_error",
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_050",
+          "template": "C",
+          "missed": [
+            "cross_section_conflict",
+            "exceed_ceiling_price"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_053",
+          "template": "C",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_057",
+          "template": "A",
+          "missed": [
+            "semantic_or_redline_trap"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_058",
+          "template": "B",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        }
+      ]
+    },
+    "bidaudit_dual_engine_live_maas": {
+      "precision": 80.0,
+      "recall": 75.79,
+      "f1": 77.84,
+      "arithmetic_recall": 73.68,
+      "consistency_recall": 74.51,
+      "tp": 72,
+      "fp": 18,
+      "fn": 23,
+      "per_category": {
+        "line_arithmetic_error": {
+          "label": "分项乘法算术错误",
+          "support": 17,
+          "precision": 100.0,
+          "recall": 70.59,
+          "f1": 82.76
+        },
+        "sum_mismatch_error": {
+          "label": "分项累加总价偏差",
+          "support": 12,
+          "precision": 100.0,
+          "recall": 58.33,
+          "f1": 73.68
+        },
+        "cn_rmb_mismatch": {
+          "label": "人民币大小写不一致",
+          "support": 9,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        },
+        "cross_section_conflict": {
+          "label": "跨章节工期/质保冲突",
+          "support": 14,
+          "precision": 100.0,
+          "recall": 64.29,
+          "f1": 78.26
+        },
+        "exceed_ceiling_price": {
+          "label": "报价超最高限价",
+          "support": 10,
+          "precision": 100.0,
+          "recall": 80.0,
+          "f1": 88.89
+        },
+        "deposit_over_limit": {
+          "label": "保证金超法定2%上限",
+          "support": 16,
+          "precision": 100.0,
+          "recall": 62.5,
+          "f1": 76.92
+        },
+        "payment_ratio_error": {
+          "label": "分期付款比例≠100%",
+          "support": 11,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        },
+        "semantic_or_redline_trap": {
+          "label": "排他性/霸王语义陷阱",
+          "support": 6,
+          "precision": 25.0,
+          "recall": 100.0,
+          "f1": 40.0
+        }
+      },
+      "clean_doc_false_alarms": [
+        {
+          "doc": "hs_001",
+          "template": "B",
+          "false_alarms": [
+            "semantic_or_redline_trap"
+          ]
+        },
+        {
+          "doc": "hs_031",
+          "template": "B",
+          "false_alarms": [
+            "semantic_or_redline_trap"
+          ]
+        },
+        {
+          "doc": "hs_032",
+          "template": "C",
+          "false_alarms": [
+            "semantic_or_redline_trap"
+          ]
+        },
+        {
+          "doc": "hs_052",
+          "template": "B",
+          "false_alarms": [
+            "semantic_or_redline_trap"
+          ]
+        }
+      ],
+      "by_template": {
+        "A": 95.65,
+        "B": 43.14,
+        "C": 86.15
+      },
+      "errors": [
+        {
+          "doc": "hs_001",
+          "template": "B",
+          "missed": [],
+          "false": [
+            "semantic_or_redline_trap"
+          ]
+        },
+        {
+          "doc": "hs_004",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit",
+            "line_arithmetic_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_007",
+          "template": "B",
+          "missed": [],
+          "false": [
+            "semantic_or_redline_trap"
+          ]
+        },
+        {
+          "doc": "hs_008",
+          "template": "C",
+          "missed": [],
+          "false": [
+            "semantic_or_redline_trap"
+          ]
+        },
+        {
+          "doc": "hs_010",
+          "template": "B",
+          "missed": [
+            "line_arithmetic_error",
+            "sum_mismatch_error"
+          ],
+          "false": [
+            "semantic_or_redline_trap"
+          ]
+        },
+        {
+          "doc": "hs_013",
+          "template": "B",
+          "missed": [
+            "cross_section_conflict",
+            "deposit_over_limit"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_014",
+          "template": "C",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_016",
+          "template": "B",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_019",
+          "template": "B",
+          "missed": [
+            "sum_mismatch_error"
+          ],
+          "false": [
+            "semantic_or_redline_trap"
+          ]
+        },
+        {
+          "doc": "hs_020",
+          "template": "C",
+          "missed": [
+            "exceed_ceiling_price"
+          ],
+          "false": [
+            "semantic_or_redline_trap"
+          ]
+        },
+        {
+          "doc": "hs_025",
+          "template": "B",
+          "missed": [
+            "sum_mismatch_error"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_026",
+          "template": "C",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_028",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_030",
+          "template": "A",
+          "missed": [],
+          "false": [
+            "semantic_or_redline_trap"
+          ]
+        },
+        {
+          "doc": "hs_031",
+          "template": "B",
+          "missed": [],
+          "false": [
+            "semantic_or_redline_trap"
+          ]
+        },
+        {
+          "doc": "hs_032",
+          "template": "C",
+          "missed": [],
+          "false": [
+            "semantic_or_redline_trap"
+          ]
+        },
+        {
+          "doc": "hs_034",
+          "template": "B",
+          "missed": [
+            "line_arithmetic_error",
+            "sum_mismatch_error"
+          ],
+          "false": [
+            "semantic_or_redline_trap"
+          ]
+        },
+        {
+          "doc": "hs_037",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_040",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_043",
+          "template": "B",
+          "missed": [
+            "cross_section_conflict"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_044",
+          "template": "C",
+          "missed": [
+            "exceed_ceiling_price"
+          ],
+          "false": []
+        },
+        {
+          "doc": "hs_046",
+          "template": "B",
+          "missed": [
+            "line_arithmetic_error"
+          ],
+          "false": [
+            "semantic_or_redline_trap"
+          ]
+        },
+        {
+          "doc": "hs_049",
+          "template": "B",
+          "missed": [
+            "deposit_over_limit",
+            "line_arithmetic_error",
+            "sum_mismatch_error"
+          ],
+          "false": [
+            "semantic_or_redline_trap"
+          ]
+        },
+        {
+          "doc": "hs_052",
+          "template": "B",
+          "missed": [],
+          "false": [
+            "semantic_or_redline_trap"
+          ]
+        },
+        {
+          "doc": "hs_053",
+          "template": "C",
+          "missed": [],
+          "false": [
+            "semantic_or_redline_trap"
+          ]
+        },
+        {
+          "doc": "hs_054",
+          "template": "A",
+          "missed": [],
+          "false": [
+            "semantic_or_redline_trap"
+          ]
+        },
+        {
+          "doc": "hs_058",
+          "template": "B",
+          "missed": [],
+          "false": [
+            "semantic_or_redline_trap"
+          ]
+        },
+        {
+          "doc": "hs_059",
+          "template": "C",
+          "missed": [],
+          "false": [
+            "semantic_or_redline_trap"
+          ]
+        },
+        {
+          "doc": "hs_060",
+          "template": "A",
+          "missed": [],
+          "false": [
+            "semantic_or_redline_trap"
+          ]
+        }
+      ]
+    }
+  }
+}

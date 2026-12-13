@@ -1,0 +1,139 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "gpu": "Tesla T4",
+  "blind_dataset_size": 24,
+  "total_labels": 35,
+  "methods": {
+    "deterministic_offline_only": {
+      "precision": 100.0,
+      "recall": 62.86,
+      "f1": 77.19,
+      "per_class": {
+        "arithmetic_error": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        },
+        "consistency_error": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        },
+        "unseen_semantic_trap": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 13,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "avg_latency_sec": 0.001
+    },
+    "pure_qwen25_3b_single_pass": {
+      "precision": 100.0,
+      "recall": 22.86,
+      "f1": 37.21,
+      "per_class": {
+        "arithmetic_error": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 10,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "consistency_error": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "unseen_semantic_trap": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 5,
+          "precision": 100.0,
+          "recall": 61.54,
+          "f1": 76.19
+        }
+      },
+      "avg_latency_sec": 1.97
+    },
+    "bidaudit_dual_plus_qwen25_3b": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "per_class": {
+        "arithmetic_error": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        },
+        "consistency_error": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        },
+        "unseen_semantic_trap": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        }
+      },
+      "avg_latency_sec": 0.27
+    }
+  },
+  "pure_llm_hallucination_examples": [
+    {
+      "doc_id": "B04",
+      "gt": [
+        "arithmetic_error",
+        "consistency_error"
+      ],
+      "pure_llm_pred": [],
+      "raw_output": "{\n  \"arithmetic_error\": false,\n  \"consistency_error\": false,\n  \"unseen_semantic_trap\": false,\n  \"reason\": \"\"\n}"
+    },
+    {
+      "doc_id": "B08",
+      "gt": [
+        "arithmetic_error",
+        "consistency_error",
+        "unseen_semantic_trap"
+      ],
+      "pure_llm_pred": [
+        "unseen_semantic_trap"
+      ],
+      "raw_output": "{\n  \"arithmetic_error\": false,\n  \"consistency_error\": false,\n  \"unseen_semantic_trap\": true,\n  \"reason\": \"第三章履约与权责说明存在显失公平的霸王条款\"\n}"
+    },
+    {
+      "doc_id": "B11",
+      "gt": [
+        "arithmetic_error",
+        "consistency_error",
+        "unseen_semantic_trap"
+      ],
+      "pure_llm_pred": [
+        "unseen_semantic_trap"
+      ],
+      "raw_output": "{\n  \"arithmetic_error\": false,\n  \"consistency_error\": false,\n  \"unseen_semantic_trap\": true,\n  \"reason\": \"第三条履约与权责说明存在单方无因解约退全款的显失公平条款\"\n}"
+    }
+  ]
+}

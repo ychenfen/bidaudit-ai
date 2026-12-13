@@ -1,0 +1,326 @@
+{
+  "dataset_size": 120,
+  "clean_doc_count": 24,
+  "defect_doc_count": 96,
+  "industries": {
+    "高校算力": 20,
+    "市政物联网": 20,
+    "智慧医疗": 20,
+    "智能制造": 20,
+    "政企信创": 20,
+    "绿色能源": 20
+  },
+  "total_ground_truth_risks": 329,
+  "methods": {
+    "baseline_keyword": {
+      "precision": 100.0,
+      "recall": 3.65,
+      "f1": 7.04,
+      "arithmetic_recall": 0.0,
+      "consistency_recall": 0.0,
+      "tp": 12,
+      "fp": 0,
+      "fn": 317,
+      "per_category": {
+        "line_arithmetic_error": {
+          "label": "分项乘法算术错误",
+          "support": 41,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "sum_mismatch_error": {
+          "label": "分项累加总价偏差",
+          "support": 60,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cn_rmb_mismatch": {
+          "label": "人民币大小写不一致",
+          "support": 52,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cross_section_conflict": {
+          "label": "跨章节工期/质保冲突",
+          "support": 38,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "exceed_ceiling_price": {
+          "label": "报价超最高限价",
+          "support": 29,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "deposit_over_limit": {
+          "label": "保证金超法定2%上限",
+          "support": 34,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "payment_ratio_error": {
+          "label": "分期付款比例≠100%",
+          "support": 32,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "semantic_or_redline_trap": {
+          "label": "排他性/霸王语义陷阱",
+          "support": 43,
+          "precision": 100.0,
+          "recall": 27.91,
+          "f1": 43.64
+        }
+      },
+      "avg_latency_ms": 0.01
+    },
+    "baseline_semantic_only": {
+      "precision": 100.0,
+      "recall": 13.07,
+      "f1": 23.12,
+      "arithmetic_recall": 0.0,
+      "consistency_recall": 0.0,
+      "tp": 43,
+      "fp": 0,
+      "fn": 286,
+      "per_category": {
+        "line_arithmetic_error": {
+          "label": "分项乘法算术错误",
+          "support": 41,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "sum_mismatch_error": {
+          "label": "分项累加总价偏差",
+          "support": 60,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cn_rmb_mismatch": {
+          "label": "人民币大小写不一致",
+          "support": 52,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cross_section_conflict": {
+          "label": "跨章节工期/质保冲突",
+          "support": 38,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "exceed_ceiling_price": {
+          "label": "报价超最高限价",
+          "support": 29,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "deposit_over_limit": {
+          "label": "保证金超法定2%上限",
+          "support": 34,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "payment_ratio_error": {
+          "label": "分期付款比例≠100%",
+          "support": 32,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "semantic_or_redline_trap": {
+          "label": "排他性/霸王语义陷阱",
+          "support": 43,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        }
+      },
+      "avg_latency_ms": 0.03
+    },
+    "ablation_semantic_plus_arith": {
+      "precision": 100.0,
+      "recall": 59.57,
+      "f1": 74.67,
+      "arithmetic_recall": 100.0,
+      "consistency_recall": 0.0,
+      "tp": 196,
+      "fp": 0,
+      "fn": 133,
+      "per_category": {
+        "line_arithmetic_error": {
+          "label": "分项乘法算术错误",
+          "support": 41,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        },
+        "sum_mismatch_error": {
+          "label": "分项累加总价偏差",
+          "support": 60,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        },
+        "cn_rmb_mismatch": {
+          "label": "人民币大小写不一致",
+          "support": 52,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        },
+        "cross_section_conflict": {
+          "label": "跨章节工期/质保冲突",
+          "support": 38,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "exceed_ceiling_price": {
+          "label": "报价超最高限价",
+          "support": 29,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "deposit_over_limit": {
+          "label": "保证金超法定2%上限",
+          "support": 34,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "payment_ratio_error": {
+          "label": "分期付款比例≠100%",
+          "support": 32,
+          "precision": 100.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "semantic_or_redline_trap": {
+          "label": "排他性/霸王语义陷阱",
+          "support": 43,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        }
+      },
+      "avg_latency_ms": 0.06
+    },
+    "bidaudit_dual_engine": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "arithmetic_recall": 100.0,
+      "consistency_recall": 100.0,
+      "tp": 329,
+      "fp": 0,
+      "fn": 0,
+      "per_category": {
+        "line_arithmetic_error": {
+          "label": "分项乘法算术错误",
+          "support": 41,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        },
+        "sum_mismatch_error": {
+          "label": "分项累加总价偏差",
+          "support": 60,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        },
+        "cn_rmb_mismatch": {
+          "label": "人民币大小写不一致",
+          "support": 52,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        },
+        "cross_section_conflict": {
+          "label": "跨章节工期/质保冲突",
+          "support": 38,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        },
+        "exceed_ceiling_price": {
+          "label": "报价超最高限价",
+          "support": 29,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        },
+        "deposit_over_limit": {
+          "label": "保证金超法定2%上限",
+          "support": 34,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        },
+        "payment_ratio_error": {
+          "label": "分期付款比例≠100%",
+          "support": 32,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        },
+        "semantic_or_redline_trap": {
+          "label": "排他性/霸王语义陷阱",
+          "support": 43,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0
+        }
+      },
+      "avg_latency_ms": 0.21
+    }
+  },
+  "scalability": [
+    {
+      "label": "10页 (~5K字)",
+      "pages": 10,
+      "char_count": 5000,
+      "chunk_count": 7,
+      "avg_latency_ms": 0.44,
+      "throughput_kchars_per_sec": 11363.6
+    },
+    {
+      "label": "50页 (~25K字)",
+      "pages": 50,
+      "char_count": 25008,
+      "chunk_count": 19,
+      "avg_latency_ms": 1.59,
+      "throughput_kchars_per_sec": 15728.3
+    },
+    {
+      "label": "100页 (~50K字)",
+      "pages": 100,
+      "char_count": 50018,
+      "chunk_count": 33,
+      "avg_latency_ms": 2.78,
+      "throughput_kchars_per_sec": 17992.1
+    },
+    {
+      "label": "200页 (~100K字)",
+      "pages": 200,
+      "char_count": 99956,
+      "chunk_count": 62,
+      "avg_latency_ms": 4.9,
+      "throughput_kchars_per_sec": 20399.2
+    }
+  ]
+}

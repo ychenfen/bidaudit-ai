@@ -1,0 +1,1147 @@
+[
+  {
+    "doc_id": "bid_001",
+    "industry": "高校算力",
+    "file": "bid_001.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_002",
+    "industry": "市政物联网",
+    "file": "bid_002.md",
+    "expected_risks": [
+      "semantic_or_redline_trap"
+    ]
+  },
+  {
+    "doc_id": "bid_003",
+    "industry": "智慧医疗",
+    "file": "bid_003.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "cross_section_conflict",
+      "deposit_over_limit",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_004",
+    "industry": "智能制造",
+    "file": "bid_004.md",
+    "expected_risks": [
+      "line_arithmetic_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_005",
+    "industry": "政企信创",
+    "file": "bid_005.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "cross_section_conflict",
+      "exceed_ceiling_price",
+      "line_arithmetic_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_006",
+    "industry": "绿色能源",
+    "file": "bid_006.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_007",
+    "industry": "高校算力",
+    "file": "bid_007.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "deposit_over_limit",
+      "payment_ratio_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_008",
+    "industry": "市政物联网",
+    "file": "bid_008.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "deposit_over_limit",
+      "exceed_ceiling_price",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_009",
+    "industry": "智慧医疗",
+    "file": "bid_009.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "deposit_over_limit",
+      "exceed_ceiling_price",
+      "line_arithmetic_error",
+      "payment_ratio_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_010",
+    "industry": "智能制造",
+    "file": "bid_010.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "cross_section_conflict",
+      "deposit_over_limit",
+      "line_arithmetic_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_011",
+    "industry": "政企信创",
+    "file": "bid_011.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_012",
+    "industry": "绿色能源",
+    "file": "bid_012.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "cross_section_conflict",
+      "deposit_over_limit",
+      "payment_ratio_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_013",
+    "industry": "高校算力",
+    "file": "bid_013.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "deposit_over_limit",
+      "line_arithmetic_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_014",
+    "industry": "市政物联网",
+    "file": "bid_014.md",
+    "expected_risks": [
+      "deposit_over_limit",
+      "line_arithmetic_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_015",
+    "industry": "智慧医疗",
+    "file": "bid_015.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "deposit_over_limit",
+      "semantic_or_redline_trap"
+    ]
+  },
+  {
+    "doc_id": "bid_016",
+    "industry": "智能制造",
+    "file": "bid_016.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_017",
+    "industry": "政企信创",
+    "file": "bid_017.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "semantic_or_redline_trap"
+    ]
+  },
+  {
+    "doc_id": "bid_018",
+    "industry": "绿色能源",
+    "file": "bid_018.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "exceed_ceiling_price",
+      "line_arithmetic_error",
+      "payment_ratio_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_019",
+    "industry": "高校算力",
+    "file": "bid_019.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "deposit_over_limit",
+      "exceed_ceiling_price",
+      "payment_ratio_error"
+    ]
+  },
+  {
+    "doc_id": "bid_020",
+    "industry": "市政物联网",
+    "file": "bid_020.md",
+    "expected_risks": [
+      "payment_ratio_error"
+    ]
+  },
+  {
+    "doc_id": "bid_021",
+    "industry": "智慧医疗",
+    "file": "bid_021.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_022",
+    "industry": "智能制造",
+    "file": "bid_022.md",
+    "expected_risks": [
+      "payment_ratio_error"
+    ]
+  },
+  {
+    "doc_id": "bid_023",
+    "industry": "政企信创",
+    "file": "bid_023.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_024",
+    "industry": "绿色能源",
+    "file": "bid_024.md",
+    "expected_risks": [
+      "cross_section_conflict",
+      "deposit_over_limit",
+      "exceed_ceiling_price",
+      "line_arithmetic_error",
+      "payment_ratio_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_025",
+    "industry": "高校算力",
+    "file": "bid_025.md",
+    "expected_risks": [
+      "cross_section_conflict",
+      "payment_ratio_error",
+      "semantic_or_redline_trap"
+    ]
+  },
+  {
+    "doc_id": "bid_026",
+    "industry": "市政物联网",
+    "file": "bid_026.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_027",
+    "industry": "智慧医疗",
+    "file": "bid_027.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_028",
+    "industry": "智能制造",
+    "file": "bid_028.md",
+    "expected_risks": [
+      "cross_section_conflict",
+      "exceed_ceiling_price"
+    ]
+  },
+  {
+    "doc_id": "bid_029",
+    "industry": "政企信创",
+    "file": "bid_029.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "cross_section_conflict",
+      "payment_ratio_error"
+    ]
+  },
+  {
+    "doc_id": "bid_030",
+    "industry": "绿色能源",
+    "file": "bid_030.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "cross_section_conflict",
+      "exceed_ceiling_price",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_031",
+    "industry": "高校算力",
+    "file": "bid_031.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_032",
+    "industry": "市政物联网",
+    "file": "bid_032.md",
+    "expected_risks": [
+      "cross_section_conflict",
+      "deposit_over_limit",
+      "line_arithmetic_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_033",
+    "industry": "智慧医疗",
+    "file": "bid_033.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "cross_section_conflict",
+      "deposit_over_limit",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_034",
+    "industry": "智能制造",
+    "file": "bid_034.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "deposit_over_limit",
+      "exceed_ceiling_price",
+      "line_arithmetic_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_035",
+    "industry": "政企信创",
+    "file": "bid_035.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "cross_section_conflict",
+      "line_arithmetic_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_036",
+    "industry": "绿色能源",
+    "file": "bid_036.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_037",
+    "industry": "高校算力",
+    "file": "bid_037.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "cross_section_conflict",
+      "line_arithmetic_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_038",
+    "industry": "市政物联网",
+    "file": "bid_038.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "deposit_over_limit",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_039",
+    "industry": "智慧医疗",
+    "file": "bid_039.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "payment_ratio_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_040",
+    "industry": "智能制造",
+    "file": "bid_040.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "line_arithmetic_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_041",
+    "industry": "政企信创",
+    "file": "bid_041.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_042",
+    "industry": "绿色能源",
+    "file": "bid_042.md",
+    "expected_risks": [
+      "cross_section_conflict",
+      "deposit_over_limit",
+      "exceed_ceiling_price",
+      "line_arithmetic_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_043",
+    "industry": "高校算力",
+    "file": "bid_043.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "exceed_ceiling_price",
+      "payment_ratio_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_044",
+    "industry": "市政物联网",
+    "file": "bid_044.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "deposit_over_limit",
+      "line_arithmetic_error",
+      "payment_ratio_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_045",
+    "industry": "智慧医疗",
+    "file": "bid_045.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "semantic_or_redline_trap"
+    ]
+  },
+  {
+    "doc_id": "bid_046",
+    "industry": "智能制造",
+    "file": "bid_046.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_047",
+    "industry": "政企信创",
+    "file": "bid_047.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "line_arithmetic_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_048",
+    "industry": "绿色能源",
+    "file": "bid_048.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "cross_section_conflict",
+      "line_arithmetic_error",
+      "payment_ratio_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_049",
+    "industry": "高校算力",
+    "file": "bid_049.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "exceed_ceiling_price",
+      "line_arithmetic_error",
+      "payment_ratio_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_050",
+    "industry": "市政物联网",
+    "file": "bid_050.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "line_arithmetic_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_051",
+    "industry": "智慧医疗",
+    "file": "bid_051.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_052",
+    "industry": "智能制造",
+    "file": "bid_052.md",
+    "expected_risks": [
+      "cross_section_conflict"
+    ]
+  },
+  {
+    "doc_id": "bid_053",
+    "industry": "政企信创",
+    "file": "bid_053.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "deposit_over_limit",
+      "exceed_ceiling_price",
+      "line_arithmetic_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_054",
+    "industry": "绿色能源",
+    "file": "bid_054.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "exceed_ceiling_price",
+      "line_arithmetic_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_055",
+    "industry": "高校算力",
+    "file": "bid_055.md",
+    "expected_risks": [
+      "cross_section_conflict",
+      "line_arithmetic_error",
+      "payment_ratio_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_056",
+    "industry": "市政物联网",
+    "file": "bid_056.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_057",
+    "industry": "智慧医疗",
+    "file": "bid_057.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "deposit_over_limit",
+      "payment_ratio_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_058",
+    "industry": "智能制造",
+    "file": "bid_058.md",
+    "expected_risks": [
+      "deposit_over_limit",
+      "line_arithmetic_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_059",
+    "industry": "政企信创",
+    "file": "bid_059.md",
+    "expected_risks": [
+      "cross_section_conflict",
+      "semantic_or_redline_trap"
+    ]
+  },
+  {
+    "doc_id": "bid_060",
+    "industry": "绿色能源",
+    "file": "bid_060.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "cross_section_conflict",
+      "exceed_ceiling_price",
+      "line_arithmetic_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_061",
+    "industry": "高校算力",
+    "file": "bid_061.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_062",
+    "industry": "市政物联网",
+    "file": "bid_062.md",
+    "expected_risks": [
+      "semantic_or_redline_trap"
+    ]
+  },
+  {
+    "doc_id": "bid_063",
+    "industry": "智慧医疗",
+    "file": "bid_063.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "deposit_over_limit",
+      "payment_ratio_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_064",
+    "industry": "智能制造",
+    "file": "bid_064.md",
+    "expected_risks": [
+      "cn_rmb_mismatch"
+    ]
+  },
+  {
+    "doc_id": "bid_065",
+    "industry": "政企信创",
+    "file": "bid_065.md",
+    "expected_risks": [
+      "payment_ratio_error"
+    ]
+  },
+  {
+    "doc_id": "bid_066",
+    "industry": "绿色能源",
+    "file": "bid_066.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_067",
+    "industry": "高校算力",
+    "file": "bid_067.md",
+    "expected_risks": [
+      "deposit_over_limit"
+    ]
+  },
+  {
+    "doc_id": "bid_068",
+    "industry": "市政物联网",
+    "file": "bid_068.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "exceed_ceiling_price",
+      "payment_ratio_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_069",
+    "industry": "智慧医疗",
+    "file": "bid_069.md",
+    "expected_risks": [
+      "cross_section_conflict",
+      "line_arithmetic_error",
+      "payment_ratio_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_070",
+    "industry": "智能制造",
+    "file": "bid_070.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "deposit_over_limit",
+      "line_arithmetic_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_071",
+    "industry": "政企信创",
+    "file": "bid_071.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_072",
+    "industry": "绿色能源",
+    "file": "bid_072.md",
+    "expected_risks": [
+      "semantic_or_redline_trap"
+    ]
+  },
+  {
+    "doc_id": "bid_073",
+    "industry": "高校算力",
+    "file": "bid_073.md",
+    "expected_risks": [
+      "cross_section_conflict"
+    ]
+  },
+  {
+    "doc_id": "bid_074",
+    "industry": "市政物联网",
+    "file": "bid_074.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "cross_section_conflict",
+      "line_arithmetic_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_075",
+    "industry": "智慧医疗",
+    "file": "bid_075.md",
+    "expected_risks": [
+      "line_arithmetic_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_076",
+    "industry": "智能制造",
+    "file": "bid_076.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_077",
+    "industry": "政企信创",
+    "file": "bid_077.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "cross_section_conflict",
+      "line_arithmetic_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_078",
+    "industry": "绿色能源",
+    "file": "bid_078.md",
+    "expected_risks": [
+      "exceed_ceiling_price",
+      "payment_ratio_error",
+      "semantic_or_redline_trap"
+    ]
+  },
+  {
+    "doc_id": "bid_079",
+    "industry": "高校算力",
+    "file": "bid_079.md",
+    "expected_risks": [
+      "cross_section_conflict",
+      "deposit_over_limit",
+      "semantic_or_redline_trap"
+    ]
+  },
+  {
+    "doc_id": "bid_080",
+    "industry": "市政物联网",
+    "file": "bid_080.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "cross_section_conflict",
+      "deposit_over_limit",
+      "exceed_ceiling_price",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_081",
+    "industry": "智慧医疗",
+    "file": "bid_081.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_082",
+    "industry": "智能制造",
+    "file": "bid_082.md",
+    "expected_risks": [
+      "semantic_or_redline_trap"
+    ]
+  },
+  {
+    "doc_id": "bid_083",
+    "industry": "政企信创",
+    "file": "bid_083.md",
+    "expected_risks": [
+      "cross_section_conflict"
+    ]
+  },
+  {
+    "doc_id": "bid_084",
+    "industry": "绿色能源",
+    "file": "bid_084.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "cross_section_conflict",
+      "deposit_over_limit",
+      "exceed_ceiling_price",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_085",
+    "industry": "高校算力",
+    "file": "bid_085.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "line_arithmetic_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_086",
+    "industry": "市政物联网",
+    "file": "bid_086.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_087",
+    "industry": "智慧医疗",
+    "file": "bid_087.md",
+    "expected_risks": [
+      "exceed_ceiling_price",
+      "line_arithmetic_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_088",
+    "industry": "智能制造",
+    "file": "bid_088.md",
+    "expected_risks": [
+      "cross_section_conflict"
+    ]
+  },
+  {
+    "doc_id": "bid_089",
+    "industry": "政企信创",
+    "file": "bid_089.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "cross_section_conflict",
+      "exceed_ceiling_price",
+      "line_arithmetic_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_090",
+    "industry": "绿色能源",
+    "file": "bid_090.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "cross_section_conflict",
+      "exceed_ceiling_price",
+      "line_arithmetic_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_091",
+    "industry": "高校算力",
+    "file": "bid_091.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_092",
+    "industry": "市政物联网",
+    "file": "bid_092.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "cross_section_conflict",
+      "exceed_ceiling_price",
+      "line_arithmetic_error",
+      "payment_ratio_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_093",
+    "industry": "智慧医疗",
+    "file": "bid_093.md",
+    "expected_risks": [
+      "cross_section_conflict",
+      "deposit_over_limit",
+      "line_arithmetic_error",
+      "payment_ratio_error",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_094",
+    "industry": "智能制造",
+    "file": "bid_094.md",
+    "expected_risks": [
+      "cross_section_conflict",
+      "exceed_ceiling_price",
+      "line_arithmetic_error",
+      "payment_ratio_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_095",
+    "industry": "政企信创",
+    "file": "bid_095.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "exceed_ceiling_price"
+    ]
+  },
+  {
+    "doc_id": "bid_096",
+    "industry": "绿色能源",
+    "file": "bid_096.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_097",
+    "industry": "高校算力",
+    "file": "bid_097.md",
+    "expected_risks": [
+      "cross_section_conflict",
+      "line_arithmetic_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_098",
+    "industry": "市政物联网",
+    "file": "bid_098.md",
+    "expected_risks": [
+      "exceed_ceiling_price",
+      "payment_ratio_error"
+    ]
+  },
+  {
+    "doc_id": "bid_099",
+    "industry": "智慧医疗",
+    "file": "bid_099.md",
+    "expected_risks": [
+      "exceed_ceiling_price"
+    ]
+  },
+  {
+    "doc_id": "bid_100",
+    "industry": "智能制造",
+    "file": "bid_100.md",
+    "expected_risks": [
+      "deposit_over_limit"
+    ]
+  },
+  {
+    "doc_id": "bid_101",
+    "industry": "政企信创",
+    "file": "bid_101.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_102",
+    "industry": "绿色能源",
+    "file": "bid_102.md",
+    "expected_risks": [
+      "semantic_or_redline_trap"
+    ]
+  },
+  {
+    "doc_id": "bid_103",
+    "industry": "高校算力",
+    "file": "bid_103.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "line_arithmetic_error",
+      "payment_ratio_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_104",
+    "industry": "市政物联网",
+    "file": "bid_104.md",
+    "expected_risks": [
+      "deposit_over_limit",
+      "line_arithmetic_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_105",
+    "industry": "智慧医疗",
+    "file": "bid_105.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_106",
+    "industry": "智能制造",
+    "file": "bid_106.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_107",
+    "industry": "政企信创",
+    "file": "bid_107.md",
+    "expected_risks": [
+      "cross_section_conflict",
+      "exceed_ceiling_price",
+      "payment_ratio_error",
+      "semantic_or_redline_trap"
+    ]
+  },
+  {
+    "doc_id": "bid_108",
+    "industry": "绿色能源",
+    "file": "bid_108.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "deposit_over_limit",
+      "line_arithmetic_error",
+      "semantic_or_redline_trap",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_109",
+    "industry": "高校算力",
+    "file": "bid_109.md",
+    "expected_risks": [
+      "deposit_over_limit",
+      "payment_ratio_error"
+    ]
+  },
+  {
+    "doc_id": "bid_110",
+    "industry": "市政物联网",
+    "file": "bid_110.md",
+    "expected_risks": [
+      "payment_ratio_error",
+      "semantic_or_redline_trap"
+    ]
+  },
+  {
+    "doc_id": "bid_111",
+    "industry": "智慧医疗",
+    "file": "bid_111.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_112",
+    "industry": "智能制造",
+    "file": "bid_112.md",
+    "expected_risks": [
+      "payment_ratio_error"
+    ]
+  },
+  {
+    "doc_id": "bid_113",
+    "industry": "政企信创",
+    "file": "bid_113.md",
+    "expected_risks": [
+      "cross_section_conflict",
+      "deposit_over_limit",
+      "exceed_ceiling_price"
+    ]
+  },
+  {
+    "doc_id": "bid_114",
+    "industry": "绿色能源",
+    "file": "bid_114.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_115",
+    "industry": "高校算力",
+    "file": "bid_115.md",
+    "expected_risks": [
+      "cross_section_conflict",
+      "deposit_over_limit",
+      "payment_ratio_error",
+      "semantic_or_redline_trap"
+    ]
+  },
+  {
+    "doc_id": "bid_116",
+    "industry": "市政物联网",
+    "file": "bid_116.md",
+    "expected_risks": []
+  },
+  {
+    "doc_id": "bid_117",
+    "industry": "智慧医疗",
+    "file": "bid_117.md",
+    "expected_risks": [
+      "deposit_over_limit"
+    ]
+  },
+  {
+    "doc_id": "bid_118",
+    "industry": "智能制造",
+    "file": "bid_118.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "sum_mismatch_error"
+    ]
+  },
+  {
+    "doc_id": "bid_119",
+    "industry": "政企信创",
+    "file": "bid_119.md",
+    "expected_risks": [
+      "cross_section_conflict"
+    ]
+  },
+  {
+    "doc_id": "bid_120",
+    "industry": "绿色能源",
+    "file": "bid_120.md",
+    "expected_risks": [
+      "line_arithmetic_error",
+      "sum_mismatch_error"
+    ]
+  }
+]

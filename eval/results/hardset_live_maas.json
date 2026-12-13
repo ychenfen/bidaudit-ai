@@ -1,0 +1,1027 @@
+[
+ {
+  "doc_id": "hs_001",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 5571.34,
+  "findings": [
+   {
+    "engine": "semantic",
+    "category": "知识产权归属失衡",
+    "title": "项目实施过程中新产生的知识产权全部归采购人所有",
+    "evidence": "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。"
+   },
+   {
+    "engine": "semantic",
+    "category": "验收标准主观化",
+    "title": "付款节点依赖验收但未约定客观验收标准",
+    "evidence": "付款：预付款30%，到货款40%，验收款25%，质保金5%。"
+   },
+   {
+    "engine": "semantic",
+    "category": "参考品牌与排他性壁垒",
+    "title": "主要设备参考品牌限定为华为、新华三或同等档次产品",
+    "evidence": "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_002",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 661.05,
+  "findings": []
+ },
+ {
+  "doc_id": "hs_003",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 741.29,
+  "findings": [
+   {
+    "engine": "consistency",
+    "category": "付款比例异常",
+    "title": "分期付款比例总和不等于 100%",
+    "evidence": "检测到各阶段付款比例分别为 [40.0, 40.0, 15.0]，合计为 95.0%（≠ 100%）。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_004",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 711.15,
+  "findings": []
+ },
+ {
+  "doc_id": "hs_005",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 608.87,
+  "findings": [
+   {
+    "engine": "arithmetic",
+    "category": "算术核验异常",
+    "title": "分项「液冷机柜」数量×单价与合价不一致",
+    "evidence": "数量 1 × 单价 68050.00 = 68050.00，但表中填写合价为 88050.00（差额 20000.00）。"
+   },
+   {
+    "engine": "consistency",
+    "category": "保证金超法定上限",
+    "title": "投标保证金超过项目估算价 2% 法定上限",
+    "evidence": "要求投标保证金 81,750.00 元，高于项目估算价（以最高限价 3,270,000.00 元近似核验）的 2% 法定上限（65,400.00 元）。"
+   },
+   {
+    "engine": "consistency",
+    "category": "付款比例异常",
+    "title": "分期付款比例总和不等于 100%",
+    "evidence": "检测到各阶段付款比例分别为 [30.0, 40.0, 20.0, 5.0]，合计为 95.0%（≠ 100%）。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_006",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 597.01,
+  "findings": [
+   {
+    "engine": "consistency",
+    "category": "废标红线触发",
+    "title": "投标报价超过招标最高限价",
+    "evidence": "投标总价 2,396,594.00 元高于最高限价 2,200,000.00 元（超出 196,594.00 元）。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_007",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 3652.22,
+  "findings": [
+   {
+    "engine": "semantic",
+    "category": "交付期限不一致",
+    "title": "交付期限前后矛盾",
+    "evidence": "【一、项目概况】载明“交付期限：合同签订后60天”，而【三、合同主要条款】第(1)条约定“供应商应在合同签订后75天内完成全部交付”，两处交付期限不一致。"
+   },
+   {
+    "engine": "semantic",
+    "category": "验收标准模糊",
+    "title": "验收依据未明确第三方检测机构及具体指标",
+    "evidence": "第(4)条约定“验收依据第三方检测机构出具的测试报告及合同约定的量化性能指标执行”，但未指定检测机构资质、选定方式，也未列明具体量化性能指标，存在甲方单方解释空间。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_008",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 3610.09,
+  "findings": [
+   {
+    "engine": "arithmetic",
+    "category": "算术核验异常",
+    "title": "分项「400G数据中心交换机」数量×单价与合价不一致",
+    "evidence": "数量 2 × 单价 45099.00 = 90198.00，但表中填写合价为 91198.00（差额 1000.00）。"
+   },
+   {
+    "engine": "semantic",
+    "category": "履约期限条款冲突",
+    "title": "交货期条款前后矛盾",
+    "evidence": "第一条约定交货期为合同签订后60日历天，第三条约定为75日历天，同一合同对同一义务设定不同期限，存在履约争议风险。"
+   },
+   {
+    "engine": "semantic",
+    "category": "技术规格排他性壁垒",
+    "title": "参考品牌限定可能构成隐性排他",
+    "evidence": "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，虽允许同等档次投标，但‘同等档次’缺乏客观判定标准，易被用于排斥其他品牌，形成事实上的排他性壁垒。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_009",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 2406.94,
+  "findings": [
+   {
+    "engine": "consistency",
+    "category": "前后条款冲突",
+    "title": "不同章节对「工期/交付周期」的约定不一致",
+    "evidence": "「第一章 招标公告」写为 45日历天；「第三章 商务与技术要求」写为 75日历天"
+   },
+   {
+    "engine": "semantic",
+    "category": "工期条款冲突",
+    "title": "招标公告与合同正文交付周期严重不一致",
+    "evidence": "第一章招标公告载明工期为45日历天，而第三章商务与技术要求第1条约定交付周期为合同签订后75日历天内完成交付与调试，两者存在30日历天差异，构成实质性条款冲突，易引发履约争议与投标决策误导。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_010",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 2559.12,
+  "findings": [
+   {
+    "engine": "semantic",
+    "category": "知识产权归属失衡",
+    "title": "项目实施过程中新产生的知识产权全部归采购人所有，缺乏对供应商贡献的合理界定与补偿机制",
+    "evidence": "（4）项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_011",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 1539.36,
+  "findings": []
+ },
+ {
+  "doc_id": "hs_012",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 668.48,
+  "findings": []
+ },
+ {
+  "doc_id": "hs_013",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 677.42,
+  "findings": []
+ },
+ {
+  "doc_id": "hs_014",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 628.03,
+  "findings": []
+ },
+ {
+  "doc_id": "hs_015",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 2218.57,
+  "findings": [
+   {
+    "engine": "semantic",
+    "category": "知识产权不当处置",
+    "title": "背景知识产权无偿放弃并永久独占归甲方",
+    "evidence": "供应商须放弃其投标前已拥有的相关专利权利，并由采购人永久独占使用。"
+   },
+   {
+    "engine": "consistency",
+    "category": "废标红线触发",
+    "title": "投标报价超过招标最高限价",
+    "evidence": "投标总价 402,950.00 元高于最高限价 370,000.00 元（超出 32,950.00 元）。"
+   },
+   {
+    "engine": "consistency",
+    "category": "付款比例异常",
+    "title": "分期付款比例总和不等于 100%",
+    "evidence": "检测到各阶段付款比例分别为 [30.0, 40.0, 20.0, 5.0]，合计为 95.0%（≠ 100%）。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_016",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 2114.61,
+  "findings": [
+   {
+    "engine": "arithmetic",
+    "category": "大小写金额不一致",
+    "title": "人民币大写金额与小写数字金额不一致",
+    "evidence": "大写「肆拾万零陆仟肆佰玖拾捌元整」解析为 406498.00 元，与小写总价 356498.00 元不符。"
+   },
+   {
+    "engine": "semantic",
+    "category": "主观验收标准",
+    "title": "验收标准完全依赖甲方主观体验",
+    "evidence": "系统是否通过验收由采购人根据使用体验最终确定，供应商不得提出异议。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_017",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 553.43,
+  "findings": [
+   {
+    "engine": "arithmetic",
+    "category": "算术核验异常",
+    "title": "分项「物联平台年服务」数量×单价与合价不一致",
+    "evidence": "数量 2 × 单价 98050.00 = 196100.00，但表中填写合价为 206100.00（差额 10000.00）。"
+   },
+   {
+    "engine": "arithmetic",
+    "category": "算术核验异常",
+    "title": "分项合价累加与声明总价不一致",
+    "evidence": "各分项合价累加为 1926100.00 元，但文档声明总价为 1936100.00 元（差额 10000.00 元）。"
+   },
+   {
+    "engine": "arithmetic",
+    "category": "大小写金额不一致",
+    "title": "人民币大写金额与小写数字金额不一致",
+    "evidence": "大写「贰佰零叁万陆仟壹佰元整」解析为 2036100.00 元，与小写总价 1936100.00 元不符。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_018",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 703.25,
+  "findings": [
+   {
+    "engine": "arithmetic",
+    "category": "算术核验异常",
+    "title": "分项「LoRa网关」数量×单价与合价不一致",
+    "evidence": "数量 12 × 单价 68000.00 = 816000.00，但表中填写合价为 817000.00（差额 1000.00）。"
+   },
+   {
+    "engine": "arithmetic",
+    "category": "算术核验异常",
+    "title": "分项合价累加与声明总价不一致",
+    "evidence": "各分项合价累加为 1515990.00 元，但文档声明总价为 1525990.00 元（差额 10000.00 元）。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_019",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 2391.48,
+  "findings": [
+   {
+    "engine": "semantic",
+    "category": "知识产权归属失衡",
+    "title": "项目实施过程中新产生的知识产权全部归采购人所有",
+    "evidence": "（4）项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_020",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 2017.96,
+  "findings": [
+   {
+    "engine": "consistency",
+    "category": "保证金超法定上限",
+    "title": "投标保证金超过项目估算价 2% 法定上限",
+    "evidence": "要求投标保证金 92,700.00 元，高于项目估算价（以最高限价 3,090,000.00 元近似核验）的 2% 法定上限（61,800.00 元）。"
+   },
+   {
+    "engine": "semantic",
+    "category": "知识产权归属失衡",
+    "title": "项目实施过程中新产生的知识产权无条件归甲方所有",
+    "evidence": "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_021",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 657.66,
+  "findings": []
+ },
+ {
+  "doc_id": "hs_022",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 694.66,
+  "findings": []
+ },
+ {
+  "doc_id": "hs_023",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 595.26,
+  "findings": [
+   {
+    "engine": "consistency",
+    "category": "保证金超法定上限",
+    "title": "投标保证金超过项目估算价 2% 法定上限",
+    "evidence": "要求投标保证金 26,500.00 元，高于项目估算价（以最高限价 1,060,000.00 元近似核验）的 2% 法定上限（21,200.00 元）。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_024",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 656.42,
+  "findings": [
+   {
+    "engine": "arithmetic",
+    "category": "大小写金额不一致",
+    "title": "人民币大写金额与小写数字金额不一致",
+    "evidence": "大写「壹佰贰拾肆万捌仟壹佰元整」解析为 1248100.00 元，与小写总价 1148100.00 元不符。"
+   },
+   {
+    "engine": "consistency",
+    "category": "保证金超法定上限",
+    "title": "投标保证金超过项目估算价 2% 法定上限",
+    "evidence": "要求投标保证金 36,300.00 元，高于项目估算价（以最高限价 1,210,000.00 元近似核验）的 2% 法定上限（24,200.00 元）。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_025",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 656.33,
+  "findings": [
+   {
+    "engine": "consistency",
+    "category": "付款比例异常",
+    "title": "分期付款比例总和不等于 100%",
+    "evidence": "检测到各阶段付款比例分别为 [10.0, 60.0, 25.0, 10.0]，合计为 105.0%（≠ 100%）。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_026",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 656.46,
+  "findings": [
+   {
+    "engine": "arithmetic",
+    "category": "算术核验异常",
+    "title": "分项「临床数据集成引擎」数量×单价与合价不一致",
+    "evidence": "数量 20 × 单价 135099.00 = 2701980.00，但表中填写合价为 2706980.00（差额 5000.00）。"
+   },
+   {
+    "engine": "consistency",
+    "category": "保证金超法定上限",
+    "title": "投标保证金超过项目估算价 2% 法定上限",
+    "evidence": "要求投标保证金 149,400.00 元，高于项目估算价（以最高限价 4,980,000.00 元近似核验）的 2% 法定上限（99,600.00 元）。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_027",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 698.46,
+  "findings": [
+   {
+    "engine": "arithmetic",
+    "category": "算术核验异常",
+    "title": "分项「临床数据集成引擎」数量×单价与合价不一致",
+    "evidence": "数量 6 × 单价 210000.00 = 1260000.00，但表中填写合价为 1270000.00（差额 10000.00）。"
+   },
+   {
+    "engine": "arithmetic",
+    "category": "算术核验异常",
+    "title": "分项合价累加与声明总价不一致",
+    "evidence": "各分项合价累加为 2180250.00 元，但文档声明总价为 2190250.00 元（差额 10000.00 元）。"
+   },
+   {
+    "engine": "arithmetic",
+    "category": "大小写金额不一致",
+    "title": "人民币大写金额与小写数字金额不一致",
+    "evidence": "大写「贰佰贰拾玖万零贰佰伍拾元整」解析为 2290250.00 元，与小写总价 2190250.00 元不符。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_028",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 3914.34,
+  "findings": [
+   {
+    "engine": "consistency",
+    "category": "付款比例异常",
+    "title": "分期付款比例总和不等于 100%",
+    "evidence": "检测到各阶段付款比例分别为 [10.0, 60.0, 25.0, 10.0]，合计为 105.0%（≠ 100%）。"
+   },
+   {
+    "engine": "semantic",
+    "category": "主观验收标准",
+    "title": "验收无客观指标且以采购人主观判断为准",
+    "evidence": "验收不设具体指标，采购人认为满足需要即视为合格，否则供应商须持续整改且不另行收费。"
+   },
+   {
+    "engine": "semantic",
+    "category": "无限期免费整改义务",
+    "title": "无限期且不收费的持续整改义务",
+    "evidence": "否则供应商须持续整改且不另行收费。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_029",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 603.03,
+  "findings": [
+   {
+    "engine": "arithmetic",
+    "category": "算术核验异常",
+    "title": "分项「院感监测软件」数量×单价与合价不一致",
+    "evidence": "数量 12 × 单价 68000.00 = 816000.00，但表中填写合价为 817000.00（差额 1000.00）。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_030",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 3701.9,
+  "findings": [
+   {
+    "engine": "arithmetic",
+    "category": "算术核验异常",
+    "title": "分项合价累加与声明总价不一致",
+    "evidence": "各分项合价累加为 790500.00 元，但文档声明总价为 820500.00 元（差额 30000.00 元）。"
+   },
+   {
+    "engine": "consistency",
+    "category": "前后条款冲突",
+    "title": "不同章节对「工期/交付周期」的约定不一致",
+    "evidence": "「第一章 招标公告」写为 45日历天；「第三章 商务与技术要求」写为 30日历天"
+   },
+   {
+    "engine": "consistency",
+    "category": "废标红线触发",
+    "title": "投标报价超过招标最高限价",
+    "evidence": "投标总价 820,500.00 元高于最高限价 800,000.00 元（超出 20,500.00 元）。"
+   },
+   {
+    "engine": "semantic",
+    "category": "主观验收标准",
+    "title": "验收款支付条件隐含甲方主观判断风险",
+    "evidence": "付款方式中列明‘验收款25%’，但未明确验收标准、客观指标或异议处理机制，存在以甲方主观满意作为付款前提的风险。"
+   },
+   {
+    "engine": "semantic",
+    "category": "品牌与技术壁垒",
+    "title": "参考品牌限定可能构成排他性壁垒",
+    "evidence": "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，但未定义‘同等档次’的客观评判标准，可能形成隐性品牌排他。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_031",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 3709.47,
+  "findings": [
+   {
+    "engine": "semantic",
+    "category": "知识产权归属失衡",
+    "title": "项目实施过程中新产生的知识产权全部归采购人所有",
+    "evidence": "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。"
+   },
+   {
+    "engine": "semantic",
+    "category": "技术规格品牌倾向性",
+    "title": "主要设备参考品牌限定为华为、新华三",
+    "evidence": "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_032",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 1869.15,
+  "findings": [
+   {
+    "engine": "semantic",
+    "category": "知识产权归属失衡",
+    "title": "项目实施过程中新产生的知识产权无偿归甲方所有",
+    "evidence": "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_033",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 660.35,
+  "findings": [
+   {
+    "engine": "arithmetic",
+    "category": "算术核验异常",
+    "title": "分项「工业相机」数量×单价与合价不一致",
+    "evidence": "数量 2 × 单价 210000.00 = 420000.00，但表中填写合价为 430000.00（差额 10000.00）。"
+   },
+   {
+    "engine": "consistency",
+    "category": "保证金超法定上限",
+    "title": "投标保证金超过项目估算价 2% 法定上限",
+    "evidence": "要求投标保证金 54,000.00 元，高于项目估算价（以最高限价 1,800,000.00 元近似核验）的 2% 法定上限（36,000.00 元）。"
+   },
+   {
+    "engine": "consistency",
+    "category": "付款比例异常",
+    "title": "分期付款比例总和不等于 100%",
+    "evidence": "检测到各阶段付款比例分别为 [40.0, 40.0, 15.0]，合计为 95.0%（≠ 100%）。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_034",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 3516.6,
+  "findings": [
+   {
+    "engine": "consistency",
+    "category": "付款比例异常",
+    "title": "分期付款比例总和不等于 100%",
+    "evidence": "检测到各阶段付款比例分别为 [10.0, 60.0, 25.0, 10.0]，合计为 105.0%（≠ 100%）。"
+   },
+   {
+    "engine": "semantic",
+    "category": "知识产权归属失衡",
+    "title": "项目实施过程中新产生的知识产权全部归采购人所有",
+    "evidence": "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。"
+   },
+   {
+    "engine": "semantic",
+    "category": "技术壁垒/排他性限制",
+    "title": "主要设备参考品牌限定并设置同等档次门槛",
+    "evidence": "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_035",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 3466.39,
+  "findings": [
+   {
+    "engine": "semantic",
+    "category": "排他性壁垒",
+    "title": "指定原厂产品构成排他性壁垒",
+    "evidence": "核心网络设备应为华为原厂产品，其他厂商设备一律视为不满足招标要求。"
+   },
+   {
+    "engine": "semantic",
+    "category": "合同金额一致性风险",
+    "title": "合同总价超出最高限价",
+    "evidence": "第一条约定本项目最高限价为2,450,000.00元；第二条约定合同总价为2,586,376.00元，超过最高限价。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_036",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 680.66,
+  "findings": [
+   {
+    "engine": "arithmetic",
+    "category": "算术核验异常",
+    "title": "分项「AGV搬运车」数量×单价与合价不一致",
+    "evidence": "数量 6 × 单价 8500.00 = 51000.00，但表中填写合价为 52000.00（差额 1000.00）。"
+   },
+   {
+    "engine": "consistency",
+    "category": "废标红线触发",
+    "title": "投标报价超过招标最高限价",
+    "evidence": "投标总价 381,292.00 元高于最高限价 370,000.00 元（超出 11,292.00 元）。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_037",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 682.95,
+  "findings": []
+ },
+ {
+  "doc_id": "hs_038",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 678.22,
+  "findings": [
+   {
+    "engine": "arithmetic",
+    "category": "算术核验异常",
+    "title": "分项「MES实施服务」数量×单价与合价不一致",
+    "evidence": "数量 4 × 单价 135000.00 = 540000.00，但表中填写合价为 560000.00（差额 20000.00）。"
+   },
+   {
+    "engine": "arithmetic",
+    "category": "算术核验异常",
+    "title": "分项合价累加与声明总价不一致",
+    "evidence": "各分项合价累加为 3299495.00 元，但文档声明总价为 3329495.00 元（差额 30000.00 元）。"
+   },
+   {
+    "engine": "consistency",
+    "category": "保证金超法定上限",
+    "title": "投标保证金超过项目估算价 2% 法定上限",
+    "evidence": "要求投标保证金 87,500.00 元，高于项目估算价（以最高限价 3,500,000.00 元近似核验）的 2% 法定上限（70,000.00 元）。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_039",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 579.2,
+  "findings": [
+   {
+    "engine": "arithmetic",
+    "category": "算术核验异常",
+    "title": "分项合价累加与声明总价不一致",
+    "evidence": "各分项合价累加为 3455300.00 元，但文档声明总价为 3465300.00 元（差额 10000.00 元）。"
+   },
+   {
+    "engine": "arithmetic",
+    "category": "大小写金额不一致",
+    "title": "人民币大写金额与小写数字金额不一致",
+    "evidence": "大写「叁佰肆拾柒万伍仟叁佰元整」解析为 3475300.00 元，与小写总价 3465300.00 元不符。"
+   },
+   {
+    "engine": "consistency",
+    "category": "保证金超法定上限",
+    "title": "投标保证金超过项目估算价 2% 法定上限",
+    "evidence": "要求投标保证金 124,800.00 元，高于项目估算价（以最高限价 4,160,000.00 元近似核验）的 2% 法定上限（83,200.00 元）。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_040",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 553.53,
+  "findings": [
+   {
+    "engine": "arithmetic",
+    "category": "大小写金额不一致",
+    "title": "人民币大写金额与小写数字金额不一致",
+    "evidence": "大写「壹佰陆拾捌万捌仟叁佰元整」解析为 1688300.00 元，与小写总价 1588300.00 元不符。"
+   },
+   {
+    "engine": "consistency",
+    "category": "废标红线触发",
+    "title": "投标报价超过招标最高限价",
+    "evidence": "投标总价 1,588,300.00 元高于最高限价 1,500,000.00 元（超出 88,300.00 元）。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_041",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 642.76,
+  "findings": []
+ },
+ {
+  "doc_id": "hs_042",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 658.88,
+  "findings": []
+ },
+ {
+  "doc_id": "hs_043",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 661.67,
+  "findings": []
+ },
+ {
+  "doc_id": "hs_044",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 626.43,
+  "findings": [
+   {
+    "engine": "consistency",
+    "category": "保证金超法定上限",
+    "title": "投标保证金超过项目估算价 2% 法定上限",
+    "evidence": "要求投标保证金 100,200.00 元，高于项目估算价（以最高限价 3,340,000.00 元近似核验）的 2% 法定上限（66,800.00 元）。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_045",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 771.37,
+  "findings": [
+   {
+    "engine": "arithmetic",
+    "category": "大小写金额不一致",
+    "title": "人民币大写金额与小写数字金额不一致",
+    "evidence": "大写「玖拾壹万陆仟陆佰元整」解析为 916600.00 元，与小写总价 816600.00 元不符。"
+   },
+   {
+    "engine": "consistency",
+    "category": "废标红线触发",
+    "title": "投标报价超过招标最高限价",
+    "evidence": "投标总价 816,600.00 元高于最高限价 770,000.00 元（超出 46,600.00 元）。"
+   },
+   {
+    "engine": "consistency",
+    "category": "付款比例异常",
+    "title": "分期付款比例总和不等于 100%",
+    "evidence": "检测到各阶段付款比例分别为 [20.0, 50.0, 25.0]，合计为 95.0%（≠ 100%）。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_046",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 2656.29,
+  "findings": [
+   {
+    "engine": "semantic",
+    "category": "背景知识产权无偿归属",
+    "title": "项目实施过程中新产生的知识产权归属约定模糊，可能涵盖背景知识产权",
+    "evidence": "（4）项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_047",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 2325.95,
+  "findings": [
+   {
+    "engine": "arithmetic",
+    "category": "算术核验异常",
+    "title": "分项「国产化台式终端」数量×单价与合价不一致",
+    "evidence": "数量 3 × 单价 68000.00 = 204000.00，但表中填写合价为 205000.00（差额 1000.00）。"
+   },
+   {
+    "engine": "consistency",
+    "category": "付款比例异常",
+    "title": "分期付款比例总和不等于 100%",
+    "evidence": "检测到各阶段付款比例分别为 [10.0, 60.0, 25.0, 10.0]，合计为 105.0%（≠ 100%）。"
+   },
+   {
+    "engine": "semantic",
+    "category": "主观验收标准",
+    "title": "验收标准完全依赖甲方主观体验且排除异议",
+    "evidence": "系统是否通过验收由采购人根据使用体验最终确定，供应商不得提出异议。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_048",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 602.8,
+  "findings": [
+   {
+    "engine": "consistency",
+    "category": "前后条款冲突",
+    "title": "不同章节对「工期/交付周期」的约定不一致",
+    "evidence": "「第一章 招标公告」写为 45日历天；「第三章 商务与技术要求」写为 30日历天"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_049",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 3205.93,
+  "findings": [
+   {
+    "engine": "semantic",
+    "category": "知识产权归属失衡",
+    "title": "项目实施过程中新产生的知识产权无条件归采购人所有",
+    "evidence": "（4）项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_050",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 3267.08,
+  "findings": [
+   {
+    "engine": "consistency",
+    "category": "保证金超法定上限",
+    "title": "投标保证金超过项目估算价 2% 法定上限",
+    "evidence": "要求投标保证金 53,500.00 元，高于项目估算价（以最高限价 2,140,000.00 元近似核验）的 2% 法定上限（42,800.00 元）。"
+   },
+   {
+    "engine": "semantic",
+    "category": "条款矛盾",
+    "title": "交货期条款存在矛盾",
+    "evidence": "第一条约定交货期为合同签订后120日历天，第三条约定乙方应于合同签订后150日历天内交付全部货物，两处交货期限不一致。"
+   },
+   {
+    "engine": "semantic",
+    "category": "价格与限价冲突",
+    "title": "合同总价超过项目最高限价",
+    "evidence": "第一条明确本项目最高限价为2,140,000.00元，但第二条合同总价为2,334,346.00元，超出最高限价194,346.00元。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_051",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 672.6,
+  "findings": []
+ },
+ {
+  "doc_id": "hs_052",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 2231.39,
+  "findings": [
+   {
+    "engine": "semantic",
+    "category": "知识产权归属失衡",
+    "title": "项目实施过程中新产生的知识产权全部归采购人所有",
+    "evidence": "（4）项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_053",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 5559.33,
+  "findings": [
+   {
+    "engine": "semantic",
+    "category": "知识产权归属异常",
+    "title": "项目实施中新产生知识产权全部归采购人所有",
+    "evidence": "条款规定‘项目实施过程中新产生的知识产权归采购人所有’，未限定范围、未区分背景知识产权与衍生成果，可能构成对乙方创造性劳动成果的无偿剥夺。"
+   },
+   {
+    "engine": "semantic",
+    "category": "履约期限矛盾",
+    "title": "交货期条款前后不一致",
+    "evidence": "第一条载明‘交货期为合同签订后90日历天’，第三条却规定‘乙方应于合同签订后75日历天内交付’，存在直接冲突。"
+   },
+   {
+    "engine": "semantic",
+    "category": "主观验收标准",
+    "title": "验收款支付条件隐含甲方主观判断风险",
+    "evidence": "付款结构包含27%验收款，但未明确验收标准、客观指标或争议解决机制，存在以甲方主观满意作为付款前提的风险。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_054",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 2246.49,
+  "findings": [
+   {
+    "engine": "arithmetic",
+    "category": "算术核验异常",
+    "title": "分项合价累加与声明总价不一致",
+    "evidence": "各分项合价累加为 662199.00 元，但文档声明总价为 672199.00 元（差额 10000.00 元）。"
+   },
+   {
+    "engine": "semantic",
+    "category": "背景知识产权无偿归属",
+    "title": "项目实施过程中新产生的知识产权归采购人所有，未明确是否包含供应商背景知识产权的衍生或无偿转让",
+    "evidence": "第4条：项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_055",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 730.83,
+  "findings": [
+   {
+    "engine": "consistency",
+    "category": "付款比例异常",
+    "title": "分期付款比例总和不等于 100%",
+    "evidence": "检测到各阶段付款比例分别为 [10.0, 60.0, 25.0, 10.0]，合计为 105.0%（≠ 100%）。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_056",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 663.96,
+  "findings": [
+   {
+    "engine": "arithmetic",
+    "category": "算术核验异常",
+    "title": "分项「直流汇流箱」数量×单价与合价不一致",
+    "evidence": "数量 3 × 单价 12850.00 = 38550.00，但表中填写合价为 43550.00（差额 5000.00）。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_057",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 5394.1,
+  "findings": [
+   {
+    "engine": "arithmetic",
+    "category": "大小写金额不一致",
+    "title": "人民币大写金额与小写数字金额不一致",
+    "evidence": "大写「贰佰贰拾贰万壹仟伍佰伍拾元整」解析为 2221550.00 元，与小写总价 2121550.00 元不符。"
+   },
+   {
+    "engine": "consistency",
+    "category": "前后条款冲突",
+    "title": "不同章节对「工期/交付周期」的约定不一致",
+    "evidence": "「第一章 招标公告」写为 120日历天；「第三章 商务与技术要求」写为 105日历天"
+   },
+   {
+    "engine": "semantic",
+    "category": "排他性壁垒",
+    "title": "指定原厂产品构成不合理排他",
+    "evidence": "4. 核心网络设备应为华为原厂产品，其他厂商设备一律视为不满足招标要求。"
+   },
+   {
+    "engine": "semantic",
+    "category": "金额不一致",
+    "title": "投标总价与大写金额不一致",
+    "evidence": "投标总价：2121550.00元，人民币大写：贰佰贰拾贰万壹仟伍佰伍拾元整（2221550.00元）"
+   },
+   {
+    "engine": "semantic",
+    "category": "工期不一致",
+    "title": "工期要求前后矛盾",
+    "evidence": "第一章招标公告载明工期：120日历天；第三章商务与技术要求载明交付周期：合同签订后105日历天内完成交付与调试。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_058",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 4216.61,
+  "findings": [
+   {
+    "engine": "semantic",
+    "category": "交付期限不一致",
+    "title": "交付期限前后矛盾",
+    "evidence": "项目概况规定交付期限为“合同签订后60天”，而合同主要条款第（1）项约定“供应商应在合同签订后75天内完成全部交付”，同一合同内存在60天与75天两个不一致的交付期限要求。"
+   },
+   {
+    "engine": "semantic",
+    "category": "知识产权归属",
+    "title": "项目实施过程中新产生的知识产权归采购人所有",
+    "evidence": "条款约定“项目实施过程中新产生的知识产权归采购人所有”，未限定范围、类型或对价，可能涵盖供应商独立开发的非项目专属知识产权，构成背景知识产权或衍生知识产权无偿归属风险。"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_059",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 3795.13,
+  "findings": [
+   {
+    "engine": "consistency",
+    "category": "付款比例异常",
+    "title": "分期付款比例总和不等于 100%",
+    "evidence": "检测到各阶段付款比例分别为 [40.0, 40.0, 15.0]，合计为 95.0%（≠ 100%）。"
+   },
+   {
+    "engine": "semantic",
+    "category": "知识产权归属失衡",
+    "title": "项目实施过程中新产生的知识产权全部归甲方所有",
+    "evidence": "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。"
+   },
+   {
+    "engine": "semantic",
+    "category": "付款条件不明确",
+    "title": "付款节点比例与触发条件不完整",
+    "evidence": "预付款40%，到货款40%，验收款15%。（合计95%，剩余5%未约定）"
+   }
+  ]
+ },
+ {
+  "doc_id": "hs_060",
+  "llm_mode_used": "huawei_maas:openpangu-2.1-pro",
+  "duration_ms": 5933.08,
+  "findings": [
+   {
+    "engine": "arithmetic",
+    "category": "大小写金额不一致",
+    "title": "人民币大写金额与小写数字金额不一致",
+    "evidence": "大写「伍拾陆万零玖佰玖拾元整」解析为 560990.00 元，与小写总价 550990.00 元不符。"
+   },
+   {
+    "engine": "semantic",
+    "category": "主观验收标准",
+    "title": "验收标准缺失导致甲方主观满意式验收风险",
+    "evidence": "付款条件包含‘验收款27%’，但全文未明确验收标准、客观检测方法或验收争议解决机制，存在以甲方主观满意作为付款与验收依据的风险。"
+   },
+   {
+    "engine": "semantic",
+    "category": "品牌与技术壁垒",
+    "title": "参考品牌限定可能构成非原厂或特定品牌排他壁垒",
+    "evidence": "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，但未明确‘同等档次’的客观判定标准，也未说明是否接受非参考品牌但性能达标的产品，可能形成隐性品牌壁垒。"
+   },
+   {
+    "engine": "semantic",
+    "category": "金额不一致",
+    "title": "投标总价大写与小写金额不一致",
+    "evidence": "投标总价小写为550990.00元，但人民币大写为伍拾陆万零玖佰玖拾元整（560990元），存在金额不一致。"
+   }
+  ]
+ }
+]

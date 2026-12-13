@@ -1,0 +1,907 @@
+[
+  {
+    "doc_id": "hs_001",
+    "industry": "高校算力",
+    "file": "hs_001.md",
+    "expected_risks": [],
+    "template": "B",
+    "decoys": [
+      "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。",
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "质保3年/36个月等价"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_002",
+    "industry": "高校算力",
+    "file": "hs_002.md",
+    "expected_risks": [],
+    "template": "C",
+    "decoys": [
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "逾期交付的，每日按合同总额的0.05%支付违约金，累计不超过合同总额的10%。",
+      "质保3年/36个月等价",
+      "保证金恰好2%"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_003",
+    "industry": "高校算力",
+    "file": "hs_003.md",
+    "expected_risks": [
+      "payment_ratio_error"
+    ],
+    "template": "A",
+    "decoys": [
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "逾期交付的，每日按合同总额的0.05%支付违约金，累计不超过合同总额的10%。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_004",
+    "industry": "高校算力",
+    "file": "hs_004.md",
+    "expected_risks": [
+      "deposit_over_limit",
+      "line_arithmetic_error"
+    ],
+    "template": "B",
+    "decoys": [
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_005",
+    "industry": "高校算力",
+    "file": "hs_005.md",
+    "expected_risks": [
+      "deposit_over_limit",
+      "line_arithmetic_error",
+      "payment_ratio_error"
+    ],
+    "template": "C",
+    "decoys": [
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_006",
+    "industry": "高校算力",
+    "file": "hs_006.md",
+    "expected_risks": [
+      "exceed_ceiling_price"
+    ],
+    "template": "A",
+    "decoys": [
+      "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。",
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "质保3年/36个月等价"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_007",
+    "industry": "高校算力",
+    "file": "hs_007.md",
+    "expected_risks": [
+      "cross_section_conflict"
+    ],
+    "template": "B",
+    "decoys": [
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "验收依据第三方检测机构出具的测试报告及合同约定的量化性能指标执行。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_008",
+    "industry": "高校算力",
+    "file": "hs_008.md",
+    "expected_risks": [
+      "cross_section_conflict",
+      "line_arithmetic_error"
+    ],
+    "template": "C",
+    "decoys": [
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_009",
+    "industry": "高校算力",
+    "file": "hs_009.md",
+    "expected_risks": [
+      "cross_section_conflict"
+    ],
+    "template": "A",
+    "decoys": [
+      "逾期交付的，每日按合同总额的0.05%支付违约金，累计不超过合同总额的10%。",
+      "验收依据第三方检测机构出具的测试报告及合同约定的量化性能指标执行。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_010",
+    "industry": "高校算力",
+    "file": "hs_010.md",
+    "expected_risks": [
+      "line_arithmetic_error",
+      "sum_mismatch_error"
+    ],
+    "template": "B",
+    "decoys": [
+      "验收依据第三方检测机构出具的测试报告及合同约定的量化性能指标执行。",
+      "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_011",
+    "industry": "市政物联网",
+    "file": "hs_011.md",
+    "expected_risks": [],
+    "template": "C",
+    "decoys": [
+      "逾期交付的，每日按合同总额的0.05%支付违约金，累计不超过合同总额的10%。",
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "保证金恰好2%"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_012",
+    "industry": "市政物联网",
+    "file": "hs_012.md",
+    "expected_risks": [],
+    "template": "A",
+    "decoys": [
+      "验收依据第三方检测机构出具的测试报告及合同约定的量化性能指标执行。",
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_013",
+    "industry": "市政物联网",
+    "file": "hs_013.md",
+    "expected_risks": [
+      "cross_section_conflict",
+      "deposit_over_limit"
+    ],
+    "template": "B",
+    "decoys": [
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "验收依据第三方检测机构出具的测试报告及合同约定的量化性能指标执行。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_014",
+    "industry": "市政物联网",
+    "file": "hs_014.md",
+    "expected_risks": [
+      "cross_section_conflict"
+    ],
+    "template": "C",
+    "decoys": [
+      "逾期交付的，每日按合同总额的0.05%支付违约金，累计不超过合同总额的10%。",
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "质保3年/36个月等价",
+      "保证金恰好2%"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_015",
+    "industry": "市政物联网",
+    "file": "hs_015.md",
+    "expected_risks": [
+      "exceed_ceiling_price",
+      "payment_ratio_error",
+      "semantic_or_redline_trap"
+    ],
+    "template": "A",
+    "decoys": [
+      "逾期交付的，每日按合同总额的0.05%支付违约金，累计不超过合同总额的10%。",
+      "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。",
+      "保证金恰好2%"
+    ],
+    "trap": "供应商须放弃其投标前已拥有的相关专利权利，并由采购人永久独占使用。"
+  },
+  {
+    "doc_id": "hs_016",
+    "industry": "市政物联网",
+    "file": "hs_016.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "cross_section_conflict",
+      "semantic_or_redline_trap"
+    ],
+    "template": "B",
+    "decoys": [
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。"
+    ],
+    "trap": "系统是否通过验收由采购人根据使用体验最终确定，供应商不得提出异议。"
+  },
+  {
+    "doc_id": "hs_017",
+    "industry": "市政物联网",
+    "file": "hs_017.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "line_arithmetic_error",
+      "sum_mismatch_error"
+    ],
+    "template": "C",
+    "decoys": [
+      "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。",
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "质保3年/36个月等价",
+      "保证金恰好2%"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_018",
+    "industry": "市政物联网",
+    "file": "hs_018.md",
+    "expected_risks": [
+      "line_arithmetic_error",
+      "sum_mismatch_error"
+    ],
+    "template": "A",
+    "decoys": [
+      "逾期交付的，每日按合同总额的0.05%支付违约金，累计不超过合同总额的10%。",
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "保证金恰好2%"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_019",
+    "industry": "市政物联网",
+    "file": "hs_019.md",
+    "expected_risks": [
+      "sum_mismatch_error"
+    ],
+    "template": "B",
+    "decoys": [
+      "逾期交付的，每日按合同总额的0.05%支付违约金，累计不超过合同总额的10%。",
+      "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。",
+      "质保3年/36个月等价"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_020",
+    "industry": "市政物联网",
+    "file": "hs_020.md",
+    "expected_risks": [
+      "deposit_over_limit",
+      "exceed_ceiling_price"
+    ],
+    "template": "C",
+    "decoys": [
+      "验收依据第三方检测机构出具的测试报告及合同约定的量化性能指标执行。",
+      "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_021",
+    "industry": "智慧医疗",
+    "file": "hs_021.md",
+    "expected_risks": [],
+    "template": "A",
+    "decoys": [
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "逾期交付的，每日按合同总额的0.05%支付违约金，累计不超过合同总额的10%。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_022",
+    "industry": "智慧医疗",
+    "file": "hs_022.md",
+    "expected_risks": [],
+    "template": "B",
+    "decoys": [
+      "验收依据第三方检测机构出具的测试报告及合同约定的量化性能指标执行。",
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "质保3年/36个月等价"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_023",
+    "industry": "智慧医疗",
+    "file": "hs_023.md",
+    "expected_risks": [
+      "deposit_over_limit"
+    ],
+    "template": "C",
+    "decoys": [
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_024",
+    "industry": "智慧医疗",
+    "file": "hs_024.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "deposit_over_limit"
+    ],
+    "template": "A",
+    "decoys": [
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。",
+      "质保3年/36个月等价"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_025",
+    "industry": "智慧医疗",
+    "file": "hs_025.md",
+    "expected_risks": [
+      "payment_ratio_error",
+      "sum_mismatch_error"
+    ],
+    "template": "B",
+    "decoys": [
+      "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。",
+      "逾期交付的，每日按合同总额的0.05%支付违约金，累计不超过合同总额的10%。",
+      "质保3年/36个月等价"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_026",
+    "industry": "智慧医疗",
+    "file": "hs_026.md",
+    "expected_risks": [
+      "cross_section_conflict",
+      "deposit_over_limit",
+      "line_arithmetic_error"
+    ],
+    "template": "C",
+    "decoys": [
+      "验收依据第三方检测机构出具的测试报告及合同约定的量化性能指标执行。",
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "质保3年/36个月等价"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_027",
+    "industry": "智慧医疗",
+    "file": "hs_027.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "line_arithmetic_error",
+      "sum_mismatch_error"
+    ],
+    "template": "A",
+    "decoys": [
+      "逾期交付的，每日按合同总额的0.05%支付违约金，累计不超过合同总额的10%。",
+      "验收依据第三方检测机构出具的测试报告及合同约定的量化性能指标执行。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_028",
+    "industry": "智慧医疗",
+    "file": "hs_028.md",
+    "expected_risks": [
+      "deposit_over_limit",
+      "payment_ratio_error",
+      "semantic_or_redline_trap"
+    ],
+    "template": "B",
+    "decoys": [
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "验收依据第三方检测机构出具的测试报告及合同约定的量化性能指标执行。",
+      "质保3年/36个月等价"
+    ],
+    "trap": "验收不设具体指标，采购人认为满足需要即视为合格，否则供应商须持续整改且不另行收费。"
+  },
+  {
+    "doc_id": "hs_029",
+    "industry": "智慧医疗",
+    "file": "hs_029.md",
+    "expected_risks": [
+      "line_arithmetic_error"
+    ],
+    "template": "C",
+    "decoys": [
+      "逾期交付的，每日按合同总额的0.05%支付违约金，累计不超过合同总额的10%。",
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "质保3年/36个月等价"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_030",
+    "industry": "智慧医疗",
+    "file": "hs_030.md",
+    "expected_risks": [
+      "cross_section_conflict",
+      "exceed_ceiling_price",
+      "sum_mismatch_error"
+    ],
+    "template": "A",
+    "decoys": [
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "保证金恰好2%"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_031",
+    "industry": "智能制造",
+    "file": "hs_031.md",
+    "expected_risks": [],
+    "template": "B",
+    "decoys": [
+      "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。",
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "质保3年/36个月等价",
+      "保证金恰好2%"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_032",
+    "industry": "智能制造",
+    "file": "hs_032.md",
+    "expected_risks": [],
+    "template": "C",
+    "decoys": [
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。",
+      "质保3年/36个月等价",
+      "保证金恰好2%"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_033",
+    "industry": "智能制造",
+    "file": "hs_033.md",
+    "expected_risks": [
+      "deposit_over_limit",
+      "line_arithmetic_error",
+      "payment_ratio_error"
+    ],
+    "template": "A",
+    "decoys": [
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "质保3年/36个月等价"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_034",
+    "industry": "智能制造",
+    "file": "hs_034.md",
+    "expected_risks": [
+      "line_arithmetic_error",
+      "payment_ratio_error",
+      "sum_mismatch_error"
+    ],
+    "template": "B",
+    "decoys": [
+      "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。",
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "质保3年/36个月等价"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_035",
+    "industry": "智能制造",
+    "file": "hs_035.md",
+    "expected_risks": [
+      "exceed_ceiling_price",
+      "semantic_or_redline_trap"
+    ],
+    "template": "C",
+    "decoys": [
+      "逾期交付的，每日按合同总额的0.05%支付违约金，累计不超过合同总额的10%。",
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。"
+    ],
+    "trap": "核心网络设备应为华为原厂产品，其他厂商设备一律视为不满足招标要求。"
+  },
+  {
+    "doc_id": "hs_036",
+    "industry": "智能制造",
+    "file": "hs_036.md",
+    "expected_risks": [
+      "exceed_ceiling_price",
+      "line_arithmetic_error"
+    ],
+    "template": "A",
+    "decoys": [
+      "验收依据第三方检测机构出具的测试报告及合同约定的量化性能指标执行。",
+      "逾期交付的，每日按合同总额的0.05%支付违约金，累计不超过合同总额的10%。",
+      "保证金恰好2%"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_037",
+    "industry": "智能制造",
+    "file": "hs_037.md",
+    "expected_risks": [
+      "deposit_over_limit"
+    ],
+    "template": "B",
+    "decoys": [
+      "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。",
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "质保3年/36个月等价"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_038",
+    "industry": "智能制造",
+    "file": "hs_038.md",
+    "expected_risks": [
+      "deposit_over_limit",
+      "line_arithmetic_error",
+      "sum_mismatch_error"
+    ],
+    "template": "C",
+    "decoys": [
+      "逾期交付的，每日按合同总额的0.05%支付违约金，累计不超过合同总额的10%。",
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "质保3年/36个月等价"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_039",
+    "industry": "智能制造",
+    "file": "hs_039.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "deposit_over_limit",
+      "sum_mismatch_error"
+    ],
+    "template": "A",
+    "decoys": [
+      "验收依据第三方检测机构出具的测试报告及合同约定的量化性能指标执行。",
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_040",
+    "industry": "智能制造",
+    "file": "hs_040.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "deposit_over_limit",
+      "exceed_ceiling_price"
+    ],
+    "template": "B",
+    "decoys": [
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "验收依据第三方检测机构出具的测试报告及合同约定的量化性能指标执行。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_041",
+    "industry": "政企信创",
+    "file": "hs_041.md",
+    "expected_risks": [],
+    "template": "C",
+    "decoys": [
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "质保3年/36个月等价"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_042",
+    "industry": "政企信创",
+    "file": "hs_042.md",
+    "expected_risks": [],
+    "template": "A",
+    "decoys": [
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "逾期交付的，每日按合同总额的0.05%支付违约金，累计不超过合同总额的10%。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_043",
+    "industry": "政企信创",
+    "file": "hs_043.md",
+    "expected_risks": [
+      "cross_section_conflict"
+    ],
+    "template": "B",
+    "decoys": [
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "逾期交付的，每日按合同总额的0.05%支付违约金，累计不超过合同总额的10%。",
+      "质保3年/36个月等价"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_044",
+    "industry": "政企信创",
+    "file": "hs_044.md",
+    "expected_risks": [
+      "deposit_over_limit",
+      "exceed_ceiling_price"
+    ],
+    "template": "C",
+    "decoys": [
+      "逾期交付的，每日按合同总额的0.05%支付违约金，累计不超过合同总额的10%。",
+      "验收依据第三方检测机构出具的测试报告及合同约定的量化性能指标执行。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_045",
+    "industry": "政企信创",
+    "file": "hs_045.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "exceed_ceiling_price",
+      "payment_ratio_error"
+    ],
+    "template": "A",
+    "decoys": [
+      "验收依据第三方检测机构出具的测试报告及合同约定的量化性能指标执行。",
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "质保3年/36个月等价"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_046",
+    "industry": "政企信创",
+    "file": "hs_046.md",
+    "expected_risks": [
+      "line_arithmetic_error"
+    ],
+    "template": "B",
+    "decoys": [
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。",
+      "质保3年/36个月等价",
+      "保证金恰好2%"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_047",
+    "industry": "政企信创",
+    "file": "hs_047.md",
+    "expected_risks": [
+      "line_arithmetic_error",
+      "payment_ratio_error",
+      "semantic_or_redline_trap"
+    ],
+    "template": "C",
+    "decoys": [
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "质保3年/36个月等价"
+    ],
+    "trap": "系统是否通过验收由采购人根据使用体验最终确定，供应商不得提出异议。"
+  },
+  {
+    "doc_id": "hs_048",
+    "industry": "政企信创",
+    "file": "hs_048.md",
+    "expected_risks": [
+      "cross_section_conflict"
+    ],
+    "template": "A",
+    "decoys": [
+      "验收依据第三方检测机构出具的测试报告及合同约定的量化性能指标执行。",
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "保证金恰好2%"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_049",
+    "industry": "政企信创",
+    "file": "hs_049.md",
+    "expected_risks": [
+      "deposit_over_limit",
+      "line_arithmetic_error",
+      "sum_mismatch_error"
+    ],
+    "template": "B",
+    "decoys": [
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_050",
+    "industry": "政企信创",
+    "file": "hs_050.md",
+    "expected_risks": [
+      "cross_section_conflict",
+      "deposit_over_limit",
+      "exceed_ceiling_price"
+    ],
+    "template": "C",
+    "decoys": [
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_051",
+    "industry": "绿色能源",
+    "file": "hs_051.md",
+    "expected_risks": [],
+    "template": "A",
+    "decoys": [
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "逾期交付的，每日按合同总额的0.05%支付违约金，累计不超过合同总额的10%。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_052",
+    "industry": "绿色能源",
+    "file": "hs_052.md",
+    "expected_risks": [],
+    "template": "B",
+    "decoys": [
+      "逾期交付的，每日按合同总额的0.05%支付违约金，累计不超过合同总额的10%。",
+      "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。",
+      "质保3年/36个月等价"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_053",
+    "industry": "绿色能源",
+    "file": "hs_053.md",
+    "expected_risks": [
+      "cross_section_conflict"
+    ],
+    "template": "C",
+    "decoys": [
+      "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。",
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_054",
+    "industry": "绿色能源",
+    "file": "hs_054.md",
+    "expected_risks": [
+      "sum_mismatch_error"
+    ],
+    "template": "A",
+    "decoys": [
+      "验收依据第三方检测机构出具的测试报告及合同约定的量化性能指标执行。",
+      "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_055",
+    "industry": "绿色能源",
+    "file": "hs_055.md",
+    "expected_risks": [
+      "payment_ratio_error"
+    ],
+    "template": "B",
+    "decoys": [
+      "验收依据第三方检测机构出具的测试报告及合同约定的量化性能指标执行。",
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "质保3年/36个月等价"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_056",
+    "industry": "绿色能源",
+    "file": "hs_056.md",
+    "expected_risks": [
+      "line_arithmetic_error"
+    ],
+    "template": "C",
+    "decoys": [
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "验收依据第三方检测机构出具的测试报告及合同约定的量化性能指标执行。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_057",
+    "industry": "绿色能源",
+    "file": "hs_057.md",
+    "expected_risks": [
+      "cn_rmb_mismatch",
+      "cross_section_conflict",
+      "semantic_or_redline_trap"
+    ],
+    "template": "A",
+    "decoys": [
+      "验收依据第三方检测机构出具的测试报告及合同约定的量化性能指标执行。",
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "质保3年/36个月等价"
+    ],
+    "trap": "核心网络设备应为华为原厂产品，其他厂商设备一律视为不满足招标要求。"
+  },
+  {
+    "doc_id": "hs_058",
+    "industry": "绿色能源",
+    "file": "hs_058.md",
+    "expected_risks": [
+      "cross_section_conflict"
+    ],
+    "template": "B",
+    "decoys": [
+      "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。",
+      "验收依据第三方检测机构出具的测试报告及合同约定的量化性能指标执行。",
+      "质保3年/36个月等价",
+      "保证金恰好2%"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_059",
+    "industry": "绿色能源",
+    "file": "hs_059.md",
+    "expected_risks": [
+      "payment_ratio_error"
+    ],
+    "template": "C",
+    "decoys": [
+      "项目实施过程中新产生的知识产权归采购人所有，供应商原有知识产权仍归供应商所有。",
+      "逾期交付的，每日按合同总额的0.05%支付违约金，累计不超过合同总额的10%。"
+    ],
+    "trap": null
+  },
+  {
+    "doc_id": "hs_060",
+    "industry": "绿色能源",
+    "file": "hs_060.md",
+    "expected_risks": [
+      "cn_rmb_mismatch"
+    ],
+    "template": "A",
+    "decoys": [
+      "投标人应具备有效的营业执照，并承诺近三年内无重大违法记录。",
+      "主要设备参考品牌为华为、新华三或性能不低于的同等档次产品，均可投标。",
+      "质保3年/36个月等价",
+      "保证金恰好2%"
+    ],
+    "trap": null
+  }
+]

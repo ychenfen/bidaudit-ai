@@ -90,3 +90,26 @@ def test_export_audit_report_docx() -> None:
         ],
     )
     assert raw[:2] == b"PK" and len(raw) > 5000
+
+
+def test_deposit_boundary_at_and_over_cap() -> None:
+    # 最高限价 1200000.00 元，2% 法定上限恰为 24000 元
+    at_cap_doc = """
+# 第一章 须知
+最高限价：1200000.00元
+投标保证金：24000元
+"""
+    chunks = split_into_sections(at_cap_doc)
+    findings = run_consistency_and_redline_audit(chunks, at_cap_doc)
+    categories = {f.category for f in findings}
+    assert "保证金超法定上限" not in categories
+
+    over_cap_doc = """
+# 第一章 须知
+最高限价：1200000.00元
+投标保证金：24002元
+"""
+    chunks = split_into_sections(over_cap_doc)
+    findings = run_consistency_and_redline_audit(chunks, over_cap_doc)
+    categories = {f.category for f in findings}
+    assert "保证金超法定上限" in categories
